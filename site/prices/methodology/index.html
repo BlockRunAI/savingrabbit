@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology: How SavingRabbit Ranks LLM API Prices | SavingRabbit</title>
+<meta name="description" content="Data sources, exact-id matching rules, blended-price presets and the provider list behind SavingRabbit&#x27;s open-model API price tables.">
+<link rel="canonical" href="https://savingrabbit.com/prices/methodology/">
+<link rel="alternate" type="text/markdown" href="/prices/methodology.md">
+<link rel="alternate" type="application/json" href="/prices/methodology.json">
+<meta name="savingrabbit-data-version" content="7f143ba933014a44">
+<meta property="og:type" content="website"><meta property="og:url" content="https://savingrabbit.com/prices/methodology/"><meta property="og:title" content="Methodology: How SavingRabbit Ranks LLM API Prices | SavingRabbit">
+<meta property="og:description" content="Data sources, exact-id matching rules, blended-price presets and the provider list behind SavingRabbit&#x27;s open-model API price tables."><meta property="og:image" content="https://savingrabbit.com/og.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/prices/prices.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"SavingRabbit price methodology","url":"https://savingrabbit.com/prices/methodology/","dateModified":"2026-12-08T02:02:53Z"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28">SavingRabbit</a>
+<nav><a href="/prices/">Model prices</a><a class="hide-sm" href="/prices/methodology/">Methodology</a><a class="hide-sm" href="/llms.txt">For agents</a></nav></div></header>
+<main class="wrap">
+<p class="crumbs"><a href="/prices/">Model prices</a> / Methodology</p>
+<h1>How the price tables are built</h1>
+<p class="lead">Prices fetched 2026-12-08T02:02:53Z, data version <span class="mono">7f143ba933014a44</span>. 78 models, 28 providers, 636 ranked listings, 383 listings left unmatched.</p>
+<h2>Sources</h2>
+<ul><li><a href="https://models.dev">models.dev</a> (MIT): provider listings, prices and context windows, <span class="mono">https://models.dev/api.json</span>.</li>
+<li>BlockRun's live model feed, <span class="mono">https://api.blockrun.ai/v1/models</span>. BlockRun runs this site; its listing is one row, ranked by the same formula, never pinned.</li></ul>
+<h2>Scope</h2>
+<p>Open-weight chat models in these families: DeepSeek, Kimi, GLM, Qwen, MiniMax, gpt-oss, Gemma, Llama, Nemotron. A model gets a page when at least 3 providers list a paid price.</p>
+<h2>Matching rules</h2>
+<ol><li>A listing attaches to a model by models.dev&#x27;s canonical_model_id when present.</li>
+<li>Otherwise by exact id: lowercase the provider&#x27;s model id and keep the part after the last &#x27;/&#x27;; it must equal the canonical model&#x27;s id the same way. Fireworks ids read &#x27;5p3&#x27; as &#x27;5.3&#x27;.</li>
+<li>A tail shared by two canonical models matches neither.</li>
+<li>One listing per provider per model: the listing whose id matches exactly; if none, the provider&#x27;s listings are used only when they all carry the same price; otherwise none is used.</li>
+<li>$0 listings are free tiers: listed with a Free badge and on /prices/free/ (any open-weight chat model), never ranked against paid rows. BlockRun&#x27;s free models are listed under BlockRun&#x27;s own id when they do not match a models.dev model exactly.</li>
+<li>Listings with no price and anything named uncensored/abliterated are not used. Everything not attached is in /prices.json under &#x27;unmatched&#x27; with a reason code, never on a page.</li>
+<li>Different checkpoints are different models (DeepSeek V4.1 Flash and V4.1 Flash 1017 are two pages).</li>
+<li>Base price only: long-context surcharges and regional variants are not blended in.</li></ol>
+<h2>Blended price</h2>
+<p class="mono">blended = (input% x input price + cacheRead% x cache-read price + output% x output price) / 100</p>
+<ul><li>Chat: 75% input, 0% cache read, 25% output.</li><li>Coding: 20% input, 70% cache read, 10% output.</li><li>Long output: 35% input, 0% cache read, 65% output.</li></ul>
+<p>Competition ranking on blended price (ties share a rank). Presets that need a cache-read price leave providers without one unranked. &#x27;Cheapest&#x27; marks rank 1 only, computed at build time.</p>
+<h2>Notes on providers</h2>
+<ul><li>Hugging Face routes language-model requests through OpenRouter (since 2026-11-16), so their listed prices can be identical. Both rows are kept.</li>
+<li>China-region official sites (Alibaba Cloud China, Moonshot AI China, MiniMax China, SiliconFlow China, Zhipu AI bigmodel.cn) are kept and labelled &#x27;China region&#x27;. Prices are in USD as models.dev lists them.</li>
+<li>AI/ML API: where it ranks first on DeepSeek models (V4.1 Flash, V4 Pro, V4 Flash Vision Exp), its own pricing page (https://aimlapi.com/ai-ml-api-pricing) was checked on 2026-12-08 and matches models.dev, so the rows are kept. None were excluded as unverifiable.</li></ul>
+<h2>BlockRun aliases</h2>
+<p>A BlockRun id that does not match a models.dev model exactly is attached to one only when BlockRun's own feed or docs name the upstream model unambiguously. Machine-readable: <a href="/prices/aliases.json">/prices/aliases.json</a>.</p>
+<div class="tbl"><table><thead><tr><th class="l">BlockRun id</th><th class="l">Attached to</th><th class="l">Justification</th></tr></thead><tbody>
+<tr><td class="l mono">deepseek/deepseek-chat</td><td class="l mono">deepseek/deepseek-v4.1-flash</td><td class="wrap">BlockRun&#x27;s feed names it &#x27;DeepSeek Chat (V4.1 Flash)&#x27; and lists the same prices as deepseek/deepseek-v4.1-flash. (<a href="https://api.blockrun.ai/v1/models">source</a>)</td></tr><tr><td class="l mono">deepseek/deepseek-reasoner</td><td class="l mono">deepseek/deepseek-v4.1-flash</td><td class="wrap">BlockRun&#x27;s feed names it &#x27;DeepSeek Reasoner (V4.1 Flash)&#x27; and lists the same prices as deepseek/deepseek-v4.1-flash. (<a href="https://api.blockrun.ai/v1/models">source</a>)</td></tr><tr><td class="l mono">nvidia/nemotron-3-ultra-550b</td><td class="l mono">nvidia/nemotron-3-ultra-550b-a55b</td><td class="wrap">blockrun.ai/free describes it as Nemotron 3 Ultra 550B, 550B total / 55B active, which is the a55b checkpoint; models.dev has one Nemotron 3 Ultra 550B. (<a href="https://blockrun.ai/free">source</a>)</td></tr>
+</tbody></table></div>
+<p>Not attached:</p><ul><li><span class="mono">nvidia/nemotron-3-super-120b</span>: The id says Nemotron 3; BlockRun&#x27;s feed and docs say Nemotron 3.5 Super 120B with image input. models.dev has nemotron-3-super-120b-a12b, nemotron-3.5-super-120b-a12b and nemotron-3.5-super-vl-120b-a12b, so the upstream is not unambiguous.</li><li><span class="mono">nvidia/nemotron-3.5-bolt</span>: BlockRun lists 131,072 tokens of context and image input; models.dev&#x27;s only Bolt, nemotron-3.5-bolt-e4b, lists 65,536 tokens and text only. The evidence does not show they are the same model.</li><li><span class="mono">moonshot/kimi-k3.1-pro-fast</span>: models.dev has no &#x27;fast&#x27; Kimi K3.1 Pro; kimi-k3.1-pro-highspeed is a different name, so the upstream is not unambiguous.</li></ul>
+<h2>Providers</h2>
+<p>Included: DeepSeek, Moonshot AI, Moonshot AI (China), Z.AI, Zhipu AI, Alibaba Cloud, Alibaba Cloud (China), MiniMax, MiniMax (China), Google AI Studio, Meta, NVIDIA, OpenRouter, Together AI, DeepInfra, Fireworks AI, Novita AI, SiliconFlow, SiliconFlow (China), Groq, Baseten, Vercel AI Gateway, Azure, Google Vertex AI, Amazon Bedrock, Hugging Face, Nebius, Requesty, NanoGPT, AI/ML API, BlockRun.</p>
+<p>Excluded:</p><ul><li>shared-account / account-pool resellers</li>
+<li>reverse-engineered or &#x27;uncensored&#x27; endpoints</li>
+<li>New API / One-API relay sites</li>
+<li>subscription coding plans and token plans (not pay-per-token)</li>
+<li>every provider not on the list above</li></ul>
+<h2>Updates</h2>
+<p>Rebuilt daily. fetchedAt is when this site fetched the source, not when the provider changed its price.</p>
+</main>
+<footer><div class="wrap">
+<p>SavingRabbit is run by <a href="https://blockrun.ai">BlockRun</a>. Prices from <a href="https://models.dev">models.dev</a> (MIT) and <a href="https://api.blockrun.ai/v1/models">BlockRun's live model feed</a>, fetched 2026-12-08T02:02:53Z. Data version <span class="mono">7f143ba933014a44</span>.</p>
+<p>This page as <a href="/prices/methodology.md">Markdown</a> · <a href="/prices/methodology.json">JSON</a> · For agents: <a href="/llms.txt">llms.txt</a> · <a href="/prices/contract.json">contract.json</a> · <a href="/openapi.json">OpenAPI</a> · <a href="/.well-known/mcp.json">MCP server</a> · <a href="/.well-known/api-catalog">API catalog</a> · <a href="/prices/methodology/">Methodology</a></p>
+</div></footer>
+</body>
+</html>

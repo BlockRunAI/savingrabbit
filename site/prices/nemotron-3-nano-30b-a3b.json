@@ -1,0 +1,202 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "nemotron-3-nano-30b-a3b",
+  "canonicalId": "nvidia/nemotron-3-nano-30b-a3b",
+  "name": "Nemotron 3 Nano 30B A3B",
+  "family": "Nemotron",
+  "url": "https://savingrabbit.com/prices/nemotron-3-nano-30b-a3b/",
+  "providerCount": 5,
+  "cheapest": {
+   "chat": [
+    "amazon-bedrock",
+    "huggingface",
+    "nano-gpt",
+    "nebius",
+    "openrouter"
+   ],
+   "coding": [
+    "huggingface",
+    "nano-gpt",
+    "nebius",
+    "openrouter"
+   ],
+   "long_output": [
+    "amazon-bedrock",
+    "huggingface",
+    "nano-gpt",
+    "nebius",
+    "openrouter"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/nemotron-3-nano-30b-a3b.json",
+  "markdown": "https://savingrabbit.com/prices/nemotron-3-nano-30b-a3b.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "nvidia.nemotron-nano-3-30b",
+    "input": "0.06",
+    "output": "0.24",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.105",
+     "coding": null,
+     "long_output": "0.177"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "input": "0.06",
+    "output": "0.24",
+    "cacheRead": "0.012",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.105",
+     "coding": "0.0444",
+     "long_output": "0.177"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "nvidia/nemotron-3-nano-30b-a3b",
+    "input": "0.06",
+    "output": "0.24",
+    "cacheRead": "0.012",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.105",
+     "coding": "0.0444",
+     "long_output": "0.177"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Nebius",
+    "providerId": "nebius",
+    "modelId": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B",
+    "input": "0.06",
+    "output": "0.24",
+    "cacheRead": "0.012",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.105",
+     "coding": "0.0444",
+     "long_output": "0.177"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.tokenfactory.nebius.com/",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "nvidia/nemotron-3-nano-30b-a3b",
+    "input": "0.06",
+    "output": "0.24",
+    "cacheRead": "0.012",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.105",
+     "coding": "0.0444",
+     "long_output": "0.177"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "minimax-m2.7",
+  "canonicalId": "minimax/MiniMax-M2.7",
+  "name": "MiniMax-M2.7",
+  "family": "MiniMax",
+  "url": "https://savingrabbit.com/prices/minimax-m2.7/",
+  "providerCount": 8,
+  "cheapest": {
+   "chat": [
+    "minimax",
+    "novita-ai",
+    "vercel"
+   ],
+   "coding": [
+    "minimax",
+    "novita-ai",
+    "vercel"
+   ],
+   "long_output": [
+    "minimax",
+    "novita-ai",
+    "vercel"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/minimax-m2.7.json",
+  "markdown": "https://savingrabbit.com/prices/minimax-m2.7.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "MiniMax",
+    "providerId": "minimax",
+    "modelId": "MiniMax-M2.7",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.io/docs/guides/quickstart",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "minimax/minimax-m2.7",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "minimax/minimax-m2.7",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": 4,
+     "long_output": 4
+    },
+    "provider": "MiniMax (China)",
+    "providerId": "minimax-cn",
+    "modelId": "MiniMax-M2.7",
+    "input": "0.3137",
+    "output": "1.2549",
+    "cacheRead": "0.0627",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.549",
+     "coding": "0.23212",
+     "long_output": "0.92548"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "MiniMax/MiniMax-M2.7",
+    "input": "0.31513",
+    "output": "1.260521",
+    "cacheRead": "0.063026",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.551478",
+     "coding": "0.233196",
+     "long_output": "0.929634"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "MiniMaxAI/MiniMax-M2.7",
+    "input": "0.6",
+    "output": "1.8",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.9",
+     "coding": null,
+     "long_output": "1.38"
+    },
+    "contextWindow": 196608,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "minimax/minimax-m2.7",
+    "input": "0.6",
+    "output": "1.8",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.9",
+     "coding": null,
+     "long_output": "1.38"
+    },
+    "contextWindow": 196608,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 8,
+     "coding": 6,
+     "long_output": 8
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "minimax/minimax-m2.7",
+    "input": "0.6543",
+    "output": "2.7625",
+    "cacheRead": "0.32715",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.18135",
+     "coding": "0.636115",
+     "long_output": "2.02463"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

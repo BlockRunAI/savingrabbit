@@ -254,10 +254,20 @@ Coverage notes:
 - git-ai notes for line-level authorship
 - an OpenTelemetry collector recipe for exact per-PR cost
 
+## Open-model API prices (savingrabbit.com/prices)
+
+`build_prices.py` (standard library only) fetches [models.dev](https://models.dev) (MIT) and BlockRun's model feed into `data/`, joins provider listings to open-weight models by exact id only, and writes the price pages, their `.md`/`.json` twins, `llms.txt`, the machine contract and discovery files into `site/`. `lib/prices_api.mjs` serves `/api/v1/{prices,resolve,models}`, the MCP server at `/mcp` and content negotiation as Cloudflare Pages Functions. Rules: [/prices/methodology/](https://savingrabbit.com/prices/methodology/).
+
+```sh
+python3 build_prices.py            # fetch, snapshot, build (add --offline to rebuild from data/)
+npx wrangler pages deploy site --project-name savingrabbit --branch prices-preview
+```
+
 ## Test
 
 ```sh
 python3 test_savingrabbit.py
+python3 test_build_prices.py       # also runs test_functions.mjs when node is installed
 ```
 
 ---

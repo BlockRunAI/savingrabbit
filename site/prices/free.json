@@ -1,0 +1,1071 @@
+{
+ "schema": "savingrabbit.free/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "stats": {
+  "freeModels": 25,
+  "freeListings": 44,
+  "freeProviders": 10
+ },
+ "models": [
+  {
+   "slug": "kimi-k3.1-pro",
+   "canonicalId": "moonshotai/kimi-k3.1-pro",
+   "name": "Kimi K3.1 Pro",
+   "family": "Kimi",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/kimi-k3.1-pro/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "moonshotai/kimi-k3.1-pro",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "glm-4.7-flash",
+   "canonicalId": "zhipuai/glm-4.7-flash",
+   "name": "GLM 4.7 Flash",
+   "family": "GLM",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/glm-4.7-flash/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "Z.AI",
+     "providerId": "zai",
+     "modelId": "glm-4.7-flash",
+     "free": true,
+     "contextWindow": 202752,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "Zhipu AI",
+     "providerId": "zhipuai",
+     "modelId": "glm-4.7-flash",
+     "free": true,
+     "contextWindow": 202752,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": "CN",
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "glm-4.6v-flash",
+   "canonicalId": "zhipuai/glm-4.6v-flash",
+   "name": "GLM-4.6V-Flash",
+   "family": "GLM",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#glm-4.6v-flash",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "Z.AI",
+     "providerId": "zai",
+     "modelId": "glm-4.6v-flash",
+     "free": true,
+     "contextWindow": 131072,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "Zhipu AI",
+     "providerId": "zhipuai",
+     "modelId": "glm-4.6v-flash",
+     "free": true,
+     "contextWindow": 131072,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": "CN",
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "glm-5.3-flash",
+   "canonicalId": "zhipuai/glm-5.3-flash",
+   "name": "GLM-5.3-Flash",
+   "family": "GLM",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/glm-5.3-flash/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "z-ai/glm-5.3-flash",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "qwen2.5-7b-instruct",
+   "canonicalId": "alibaba/qwen2.5-7b-instruct",
+   "name": "qwen2.5-7b-instruct",
+   "family": "Qwen",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#qwen2.5-7b-instruct",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "SiliconFlow (China)",
+     "providerId": "siliconflow-cn",
+     "modelId": "Qwen/Qwen2.5-7B-Instruct",
+     "free": true,
+     "contextWindow": 33000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": "CN",
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://cloud.siliconflow.com/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "qwen3-8b",
+   "canonicalId": "alibaba/qwen3-8b",
+   "name": "qwen3-8b",
+   "family": "Qwen",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#qwen3-8b",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "SiliconFlow (China)",
+     "providerId": "siliconflow-cn",
+     "modelId": "Qwen/Qwen3-8B",
+     "free": true,
+     "contextWindow": 131000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": "CN",
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://cloud.siliconflow.com/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "qwen3.5-4b",
+   "canonicalId": "alibaba/qwen3.5-4b",
+   "name": "qwen3.5-4b",
+   "family": "Qwen",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#qwen3.5-4b",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "SiliconFlow (China)",
+     "providerId": "siliconflow-cn",
+     "modelId": "Qwen/Qwen3.5-4B",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": "CN",
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://cloud.siliconflow.com/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "minimax-m3.1-flash",
+   "canonicalId": "minimax/MiniMax-M3.1-Flash",
+   "name": "MiniMax-M3.1-Flash",
+   "family": "MiniMax",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/minimax-m3.1-flash/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "nvidia/minimax-m3.1-flash",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"nvidia/minimax-m3.1-flash\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    },
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "minimaxai/minimax-m3.1-flash",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "gemma-4-26b-a4b-it",
+   "canonicalId": "google/gemma-4-26b-a4b-it",
+   "name": "Gemma 4 26B A4B IT",
+   "family": "Gemma",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/gemma-4-26b-a4b-it/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "Google AI Studio",
+     "providerId": "google",
+     "modelId": "gemma-4-26b-a4b-it",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "OpenRouter",
+     "providerId": "openrouter",
+     "modelId": "google/gemma-4-26b-a4b-it:free",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://openrouter.ai/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "gemma-4-31b-it",
+   "canonicalId": "google/gemma-4-31b-it",
+   "name": "Gemma 4 31B IT",
+   "family": "Gemma",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/gemma-4-31b-it/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "Google AI Studio",
+     "providerId": "google",
+     "modelId": "gemma-4-31b-it",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://ai.google.dev/gemini-api/docs/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "OpenRouter",
+     "providerId": "openrouter",
+     "modelId": "google/gemma-4-31b-it:free",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://openrouter.ai/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "Requesty",
+     "providerId": "requesty",
+     "modelId": "gemma-4-31b-it",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://requesty.ai/solution/llm-routing/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nemotron-3-nano-omni-30b-a3b-reasoning",
+   "canonicalId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   "name": "Nemotron 3 Nano Omni",
+   "family": "Nemotron",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#nemotron-3-nano-omni-30b-a3b-reasoning",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+     "free": true,
+     "contextWindow": 256000,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"nvidia/nemotron-3-nano-omni-30b-a3b-reasoning\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    },
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+     "free": true,
+     "contextWindow": 256000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "OpenRouter",
+     "providerId": "openrouter",
+     "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+     "free": true,
+     "contextWindow": 256000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://openrouter.ai/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "Requesty",
+     "providerId": "requesty",
+     "modelId": "nemotron-3-nano-omni-30b-a3b-reasoning",
+     "free": true,
+     "contextWindow": 131072,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://requesty.ai/solution/llm-routing/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nemotron-3-ultra-550b-a55b",
+   "canonicalId": "nvidia/nemotron-3-ultra-550b-a55b",
+   "name": "Nemotron 3 Ultra 550B A55B",
+   "family": "Nemotron",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/nemotron-3-ultra-550b-a55b/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "nvidia/nemotron-3-ultra-550b",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"nvidia/nemotron-3-ultra-550b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    },
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "nvidia/nemotron-3-ultra-550b-a55b",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "OpenRouter",
+     "providerId": "openrouter",
+     "modelId": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://openrouter.ai/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "Requesty",
+     "providerId": "requesty",
+     "modelId": "nemotron-3-ultra-550b-a55b",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://requesty.ai/solution/llm-routing/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nemotron-3.5-bolt-e4b",
+   "canonicalId": "nvidia/nemotron-3.5-bolt-e4b",
+   "name": "Nemotron 3.5 Bolt E4B",
+   "family": "Nemotron",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#nemotron-3.5-bolt-e4b",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "nvidia/nemotron-3.5-bolt-e4b",
+     "free": true,
+     "contextWindow": 65536,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nemotron-3.5-lightning",
+   "canonicalId": "nvidia/nemotron-3.5-lightning",
+   "name": "Nemotron 3.5 Lightning 30B A3B",
+   "family": "Nemotron",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/nemotron-3.5-lightning/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "nvidia/nemotron-3.5-lightning",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"nvidia/nemotron-3.5-lightning\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    },
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "nvidia/nemotron-3.5-lightning-30b-a3b",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "OpenRouter",
+     "providerId": "openrouter",
+     "modelId": "nvidia/nemotron-3.5-lightning:free",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://openrouter.ai/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "Requesty",
+     "providerId": "requesty",
+     "modelId": "nemotron-3.5-lightning-30b-a3b",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://requesty.ai/solution/llm-routing/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "Vercel AI Gateway",
+     "providerId": "vercel",
+     "modelId": "nvidia/nemotron-3.5-lightning-free",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nemotron-3.5-super-vl-120b-a12b",
+   "canonicalId": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "name": "Nemotron 3.5 Super VL 120B A12B",
+   "family": "Nemotron",
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/nemotron-3.5-super-vl-120b-a12b/",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": true,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    },
+    {
+     "provider": "OpenRouter",
+     "providerId": "openrouter",
+     "modelId": "nvidia/nemotron-3.5-super-vl:free",
+     "free": true,
+     "contextWindow": 1000000,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://openrouter.ai/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "allam-2-7b",
+   "canonicalId": "sdaia/allam-2-7b",
+   "name": "ALLaM-2-7b",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#allam-2-7b",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "Groq",
+     "providerId": "groq",
+     "modelId": "allam-2-7b",
+     "free": true,
+     "contextWindow": 4096,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://console.groq.com/docs/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "inkling-2-small",
+   "canonicalId": "thinkingmachines/inkling-2-small",
+   "name": "Inkling 2 Small",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#inkling-2-small",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "thinkingmachines/inkling-2-small",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "ising-calibration-1.5-31b",
+   "canonicalId": "nvidia/ising-calibration-1.5-31b",
+   "name": "Ising Calibration 1.5 31B",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#ising-calibration-1.5-31b",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "nvidia/ising-calibration-1.5-31b",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "laguna-xs-2.1",
+   "canonicalId": "poolside/laguna-xs-2.1",
+   "name": "Laguna XS 2.1",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#laguna-xs-2.1",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "poolside/laguna-xs-2.1",
+     "free": true,
+     "contextWindow": 131072,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"poolside/laguna-xs-2.1\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    },
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "poolside/laguna-xs-2.1",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "lfm3-1.7b",
+   "canonicalId": "liquid/lfm3-1.7b",
+   "name": "LFM3-1.7B",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#lfm3-1.7b",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "OpenRouter",
+     "providerId": "openrouter",
+     "modelId": "liquid/lfm-3-1.7b:free",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://openrouter.ai/models",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "mistral-large-4",
+   "canonicalId": "mistral/mistral-large-4",
+   "name": "Mistral Large 4",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#mistral-large-4",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "mistralai/mistral-large-4-1t-a52b",
+     "free": true,
+     "contextWindow": 262144,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "nemotron-3.5-bolt",
+   "canonicalId": null,
+   "name": "Nemotron 3.5 Bolt",
+   "family": null,
+   "openWeights": null,
+   "url": "https://savingrabbit.com/prices/free/#nemotron-3.5-bolt",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "nvidia/nemotron-3.5-bolt",
+     "free": true,
+     "contextWindow": 131072,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"nvidia/nemotron-3.5-bolt\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    }
+   ]
+  },
+  {
+   "slug": "nemotron-3-super-120b",
+   "canonicalId": null,
+   "name": "Nemotron 3.5 Super 120B",
+   "family": null,
+   "openWeights": null,
+   "url": "https://savingrabbit.com/prices/free/#nemotron-3-super-120b",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "nvidia/nemotron-3-super-120b",
+     "free": true,
+     "contextWindow": 131072,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"nvidia/nemotron-3-super-120b\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    }
+   ]
+  },
+  {
+   "slug": "riva-translate-4b-instruct-v2",
+   "canonicalId": "nvidia/riva-translate-4b-instruct-v2",
+   "name": "Riva Translate 4B Instruct v2",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#riva-translate-4b-instruct-v2",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "nvidia/riva-translate-4b-instruct-v2",
+     "free": true,
+     "contextWindow": 8192,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "step-5-preview",
+   "canonicalId": "stepfun/step-5-preview",
+   "name": "Step 5 Preview",
+   "family": null,
+   "openWeights": true,
+   "url": "https://savingrabbit.com/prices/free/#step-5-preview",
+   "json": "https://savingrabbit.com/prices/free.json",
+   "markdown": "https://savingrabbit.com/prices/free.md",
+   "modelPage": false,
+   "providers": [
+    {
+     "provider": "BlockRun",
+     "providerId": "blockrun",
+     "modelId": "stepfun/step-5-preview",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+     "limitsSource": "https://blockrun.ai/free",
+     "isBlockRun": true,
+     "region": null,
+     "source": {
+      "dataset": "blockrun",
+      "url": "https://api.blockrun.ai/v1/models",
+      "fetchedAt": "2026-12-08T02:03:09Z"
+     },
+     "noKey": true,
+     "callUrl": "https://blockrun.ai/free",
+     "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"stepfun/step-5-preview\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+    },
+    {
+     "provider": "NVIDIA",
+     "providerId": "nvidia",
+     "modelId": "stepfun-ai/step-5-preview",
+     "free": true,
+     "contextWindow": 1048576,
+     "limits": null,
+     "limitsSource": null,
+     "isBlockRun": false,
+     "region": null,
+     "source": {
+      "dataset": "models.dev",
+      "url": "https://docs.api.nvidia.com/nim/",
+      "fetchedAt": "2026-12-08T02:02:53Z"
+     }
+    }
+   ]
+  }
+ ]
+}

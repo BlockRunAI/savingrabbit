@@ -1,0 +1,27 @@
+{
+ "protocolVersion": "2025-11-25",
+ "serverInfo": {
+  "name": "savingrabbit-prices",
+  "version": "1.0.0+7f143ba933014a44"
+ },
+ "description": "Open-weight LLM API prices by provider. Anonymous and read-only.",
+ "transport": {
+  "type": "streamable-http",
+  "url": "https://savingrabbit.com/mcp"
+ },
+ "authentication": {
+  "required": false
+ },
+ "tools": [
+  "get_prices",
+  "resolve_model",
+  "list_models",
+  "compare_providers"
+ ],
+ "links": {
+  "llms": "https://savingrabbit.com/llms.txt",
+  "openapi": "https://savingrabbit.com/openapi.json",
+  "apiCatalog": "https://savingrabbit.com/.well-known/api-catalog",
+  "machineContract": "https://savingrabbit.com/prices/contract.json"
+ }
+}

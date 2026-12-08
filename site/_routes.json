@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "include": [
+  "/",
+  "/index.md",
+  "/llms.txt",
+  "/robots.txt",
+  "/sitemap.xml",
+  "/openapi.json",
+  "/prices",
+  "/prices.md",
+  "/prices.json",
+  "/prices/*",
+  "/api/v1/*",
+  "/mcp",
+  "/.well-known/*"
+ ],
+ "exclude": [
+  "/api/contact"
+ ]
+}

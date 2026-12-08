@@ -1,0 +1,299 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen3.6-35b-a3b",
+  "canonicalId": "alibaba/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B-A3B",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen3.6-35b-a3b/",
+  "providerCount": 9,
+  "cheapest": {
+   "chat": [
+    "huggingface"
+   ],
+   "coding": [
+    "huggingface"
+   ],
+   "long_output": [
+    "huggingface"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen3.6-35b-a3b.json",
+  "markdown": "https://savingrabbit.com/prices/qwen3.6-35b-a3b.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen3.6-35B-A3B",
+    "input": "0.1",
+    "output": "0.89",
+    "cacheRead": "0.035",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2975",
+     "coding": "0.1335",
+     "long_output": "0.6135"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 3
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "Qwen/Qwen3.6-35B-A3B",
+    "input": "0.1",
+    "output": "0.95",
+    "cacheRead": "0.1",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.3125",
+     "coding": "0.185",
+     "long_output": "0.6525"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen3.6-35b-a3b",
+    "input": "0.12",
+    "output": "0.9",
+    "cacheRead": "0.108",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.315",
+     "coding": "0.1896",
+     "long_output": "0.627"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 4
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "qwen/qwen3.6-35b-a3b",
+    "input": "0.248",
+    "output": "1.485",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.55725",
+     "coding": null,
+     "long_output": "1.05205"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": null,
+     "long_output": 5
+    },
+    "provider": "SiliconFlow (China)",
+    "providerId": "siliconflow-cn",
+    "modelId": "Qwen/Qwen3.6-35B-A3B",
+    "input": "0.26900546",
+    "output": "1.61403276",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.605262",
+     "coding": null,
+     "long_output": "1.143273"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "qwen3.6-35b-a3b",
+    "input": "0.269489",
+    "output": "1.616936",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.606351",
+     "coding": null,
+     "long_output": "1.14533"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 7,
+     "coding": 4,
+     "long_output": 7
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "Qwen/Qwen3.6-35B-A3B",
+    "input": "0.24",
+    "output": "1.8",
+    "cacheRead": "0.15",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.63",
+     "coding": "0.333",
+     "long_output": "1.254"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 8,
+     "coding": null,
+     "long_output": 8
+    },
+    "provider": "Alibaba Cloud",
+    "providerId": "alibaba",
+    "modelId": "qwen3.6-35b-a3b",
+    "input": "0.375",
+    "output": "2.25",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.84375",
+     "coding": null,
+     "long_output": "1.59375"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 8,
+     "coding": null,
+     "long_output": 8
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "alibaba/qwen3.6-35b-a3b",
+    "input": "0.375",
+    "output": "2.25",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.84375",
+     "coding": null,
+     "long_output": "1.59375"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

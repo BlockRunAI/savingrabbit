@@ -1,0 +1,435 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "minimax-m3",
+  "canonicalId": "minimax/MiniMax-M3",
+  "name": "MiniMax-M3",
+  "family": "MiniMax",
+  "url": "https://savingrabbit.com/prices/minimax-m3/",
+  "providerCount": 14,
+  "cheapest": {
+   "chat": [
+    "huggingface"
+   ],
+   "coding": [
+    "huggingface"
+   ],
+   "long_output": [
+    "huggingface"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/minimax-m3.json",
+  "markdown": "https://savingrabbit.com/prices/minimax-m3.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "MiniMaxAI/MiniMax-M3",
+    "input": "0.23",
+    "output": "0.96",
+    "cacheRead": "0.05",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.4125",
+     "coding": "0.177",
+     "long_output": "0.7045"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "MiniMaxAI/MiniMax-M3",
+    "input": "0.28",
+    "output": "1.1",
+    "cacheRead": "0.056",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.485",
+     "coding": "0.2052",
+     "long_output": "0.813"
+    },
+    "contextWindow": 524288,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": null,
+     "long_output": 3
+    },
+    "provider": "BlockRun",
+    "providerId": "blockrun",
+    "modelId": "minimax/minimax-m3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": null,
+     "long_output": "0.885"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": true,
+    "region": null,
+    "source": {
+     "dataset": "blockrun",
+     "url": "https://api.blockrun.ai/v1/models",
+     "fetchedAt": "2026-12-08T02:03:09Z"
+    },
+    "callUrl": "https://blockrun.ai/models/minimax-minimax-m3"
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "Fireworks AI",
+    "providerId": "fireworks-ai",
+    "modelId": "accounts/fireworks/models/minimax-m3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 512000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://fireworks.ai/docs/",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "MiniMax",
+    "providerId": "minimax",
+    "modelId": "MiniMax-M3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.io/docs/guides/quickstart",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "minimax/minimax-m3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 512000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "Nebius",
+    "providerId": "nebius",
+    "modelId": "MiniMaxAI/MiniMax-M3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.tokenfactory.nebius.com/",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "minimax/minimax-m3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "minimax/minimax-m3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "Requesty",
+    "providerId": "requesty",
+    "modelId": "minimax-m3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 512000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://requesty.ai/solution/llm-routing/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "MiniMaxAI/MiniMax-M3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "minimax/minimax-m3",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 13,
+     "coding": 12,
+     "long_output": 13
+    },
+    "provider": "MiniMax (China)",
+    "providerId": "minimax-cn",
+    "modelId": "MiniMax-M3",
+    "input": "0.3137",
+    "output": "1.2549",
+    "cacheRead": "0.0627",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.549",
+     "coding": "0.23212",
+     "long_output": "0.92548"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 14,
+     "coding": 13,
+     "long_output": 14
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "MiniMax/MiniMax-M3",
+    "input": "0.314607",
+    "output": "1.258428",
+    "cacheRead": "0.062921",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.550562",
+     "coding": "0.232809",
+     "long_output": "0.928091"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

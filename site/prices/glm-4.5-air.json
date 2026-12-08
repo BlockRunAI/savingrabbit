@@ -1,0 +1,275 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "glm-4.5-air",
+  "canonicalId": "zhipuai/glm-4.5-air",
+  "name": "GLM-4.5-Air",
+  "family": "GLM",
+  "url": "https://savingrabbit.com/prices/glm-4.5-air/",
+  "providerCount": 8,
+  "cheapest": {
+   "chat": [
+    "nano-gpt",
+    "novita-ai"
+   ],
+   "coding": [
+    "nano-gpt",
+    "novita-ai"
+   ],
+   "long_output": [
+    "nano-gpt",
+    "novita-ai"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/glm-4.5-air.json",
+  "markdown": "https://savingrabbit.com/prices/glm-4.5-air.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "z-ai/GLM-4.5-Air",
+    "input": "0.13",
+    "output": "0.85",
+    "cacheRead": "0.025",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.31",
+     "coding": "0.1285",
+     "long_output": "0.598"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "zai-org/glm-4.5-air",
+    "input": "0.13",
+    "output": "0.85",
+    "cacheRead": "0.025",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.31",
+     "coding": "0.1285",
+     "long_output": "0.598"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 4
+    },
+    "provider": "Zhipu AI",
+    "providerId": "zhipuai",
+    "modelId": "glm-4.5-air",
+    "input": "0.11952",
+    "output": "0.89637",
+    "cacheRead": "0.0239",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.313733",
+     "coding": "0.130271",
+     "long_output": "0.624473"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 3
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "zai-org/GLM-4.5-Air",
+    "input": "0.14",
+    "output": "0.86",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.32",
+     "coding": null,
+     "long_output": "0.608"
+    },
+    "contextWindow": 131000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": null,
+     "long_output": 5
+    },
+    "provider": "SiliconFlow (China)",
+    "providerId": "siliconflow-cn",
+    "modelId": "zai-org/GLM-4.5-Air",
+    "input": "0.14944748",
+    "output": "0.89668487",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.336257",
+     "coding": null,
+     "long_output": "0.635152"
+    },
+    "contextWindow": 131000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": 4,
+     "long_output": 6
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "z-ai/glm-4.5-air",
+    "input": "0.2",
+    "output": "1.1",
+    "cacheRead": "0.03",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.425",
+     "coding": "0.171",
+     "long_output": "0.785"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": 4,
+     "long_output": 6
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "zai/glm-4.5-air",
+    "input": "0.2",
+    "output": "1.1",
+    "cacheRead": "0.03",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.425",
+     "coding": "0.171",
+     "long_output": "0.785"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": 4,
+     "long_output": 6
+    },
+    "provider": "Z.AI",
+    "providerId": "zai",
+    "modelId": "glm-4.5-air",
+    "input": "0.2",
+    "output": "1.1",
+    "cacheRead": "0.03",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.425",
+     "coding": "0.171",
+     "long_output": "0.785"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.z.ai/guides/overview/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

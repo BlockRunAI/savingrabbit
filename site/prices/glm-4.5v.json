@@ -1,0 +1,218 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "glm-4.5v",
+  "canonicalId": "zhipuai/glm-4.5v",
+  "name": "GLM-4.5V",
+  "family": "GLM",
+  "url": "https://savingrabbit.com/prices/glm-4.5v/",
+  "providerCount": 6,
+  "cheapest": {
+   "chat": [
+    "zhipuai"
+   ],
+   "coding": [
+    "zhipuai"
+   ],
+   "long_output": [
+    "zhipuai"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/glm-4.5v.json",
+  "markdown": "https://savingrabbit.com/prices/glm-4.5v.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Zhipu AI",
+    "providerId": "zhipuai",
+    "modelId": "glm-4.5v",
+    "input": "0.29879",
+    "output": "0.89637",
+    "cacheRead": "0.05976",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.448185",
+     "coding": "0.191227",
+     "long_output": "0.687217"
+    },
+    "contextWindow": 64000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "z-ai/glm-4.5v",
+    "input": "0.6",
+    "output": "1.8",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.9",
+     "coding": "0.377",
+     "long_output": "1.38"
+    },
+    "contextWindow": 65536,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "z-ai/glm-4.5v",
+    "input": "0.6",
+    "output": "1.8",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.9",
+     "coding": "0.377",
+     "long_output": "1.38"
+    },
+    "contextWindow": 65536,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "zai/glm-4.5v",
+    "input": "0.6",
+    "output": "1.8",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.9",
+     "coding": "0.377",
+     "long_output": "1.38"
+    },
+    "contextWindow": 66000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "Z.AI",
+    "providerId": "zai",
+    "modelId": "glm-4.5v",
+    "input": "0.6",
+    "output": "1.8",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.9",
+     "coding": "0.377",
+     "long_output": "1.38"
+    },
+    "contextWindow": 64000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.z.ai/guides/overview/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": 6,
+     "long_output": 6
+    },
+    "provider": "AI/ML API",
+    "providerId": "aimlapi",
+    "modelId": "z-ai/glm-4.5v",
+    "input": "0.6348",
+    "output": "1.9044",
+    "cacheRead": "0.11638",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.9522",
+     "coding": "0.398866",
+     "long_output": "1.46004"
+    },
+    "contextWindow": 65536,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aimlapi.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

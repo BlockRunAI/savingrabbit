@@ -1,0 +1,245 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "gemma-3-12b-it",
+  "canonicalId": "google/gemma-3-12b-it",
+  "name": "Gemma 3 12B IT",
+  "family": "Gemma",
+  "url": "https://savingrabbit.com/prices/gemma-3-12b-it/",
+  "providerCount": 7,
+  "cheapest": {
+   "chat": [
+    "novita-ai"
+   ],
+   "coding": [
+    "aimlapi"
+   ],
+   "long_output": [
+    "novita-ai"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/gemma-3-12b-it.json",
+  "markdown": "https://savingrabbit.com/prices/gemma-3-12b-it.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "google/gemma-3-12b-it",
+    "input": "0.05",
+    "output": "0.1",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.0625",
+     "coding": null,
+     "long_output": "0.0825"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "google/gemma-3-12b-it",
+    "input": "0.05",
+    "output": "0.15",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.075",
+     "coding": null,
+     "long_output": "0.115"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "google/gemma-3-12b-it",
+    "input": "0.05",
+    "output": "0.15",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.075",
+     "coding": null,
+     "long_output": "0.115"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "google/gemma-3-12b-it",
+    "input": "0.05",
+    "output": "0.15",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.075",
+     "coding": null,
+     "long_output": "0.115"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 1,
+     "long_output": 5
+    },
+    "provider": "AI/ML API",
+    "providerId": "aimlapi",
+    "modelId": "google/gemma-3-12b-it",
+    "input": "0.0529",
+    "output": "0.1587",
+    "cacheRead": "0.04232",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.07935",
+     "coding": "0.056074",
+     "long_output": "0.12167"
+    },
+    "contextWindow": 131000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aimlapi.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "google.gemma-3-12b-it",
+    "input": "0.09",
+    "output": "0.29",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.14",
+     "coding": null,
+     "long_output": "0.22"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 7,
+     "coding": 2,
+     "long_output": 7
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "unsloth/gemma-3-12b-it",
+    "input": "0.272",
+    "output": "0.272",
+    "cacheRead": "0.136",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.272",
+     "coding": "0.1768",
+     "long_output": "0.272"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

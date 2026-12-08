@@ -1,0 +1,274 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen3.5-397b-a17b",
+  "canonicalId": "alibaba/qwen3.5-397b-a17b",
+  "name": "Qwen3.5 397B-A17B",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen3.5-397b-a17b/",
+  "providerCount": 8,
+  "cheapest": {
+   "chat": [
+    "alibaba-cn"
+   ],
+   "coding": [
+    "deepinfra",
+    "huggingface",
+    "nano-gpt"
+   ],
+   "long_output": [
+    "alibaba-cn"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen3.5-397b-a17b.json",
+  "markdown": "https://savingrabbit.com/prices/qwen3.5-397b-a17b.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "qwen3.5-397b-a17b",
+    "input": "0.172",
+    "output": "1.032",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.387",
+     "coding": null,
+     "long_output": "0.731"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "Qwen/Qwen3.5-397B-A17B",
+    "input": "0.39",
+    "output": "2.34",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.8775",
+     "coding": null,
+     "long_output": "1.6575"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 1,
+     "long_output": 3
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "Qwen/Qwen3.5-397B-A17B",
+    "input": "0.45",
+    "output": "3",
+    "cacheRead": "0.22",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.0875",
+     "coding": "0.544",
+     "long_output": "2.1075"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 1,
+     "long_output": 3
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen3.5-397B-A17B",
+    "input": "0.45",
+    "output": "3",
+    "cacheRead": "0.22",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.0875",
+     "coding": "0.544",
+     "long_output": "2.1075"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 1,
+     "long_output": 3
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "input": "0.45",
+    "output": "3",
+    "cacheRead": "0.22",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.0875",
+     "coding": "0.544",
+     "long_output": "2.1075"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": 4,
+     "long_output": 6
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "input": "0.5",
+    "output": "3.6",
+    "cacheRead": "0.3",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.275",
+     "coding": "0.67",
+     "long_output": "2.515"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 7,
+     "coding": null,
+     "long_output": 7
+    },
+    "provider": "Alibaba Cloud",
+    "providerId": "alibaba",
+    "modelId": "qwen3.5-397b-a17b",
+    "input": "0.6",
+    "output": "3.6",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.35",
+     "coding": null,
+     "long_output": "2.55"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 7,
+     "coding": null,
+     "long_output": 7
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "qwen/qwen3.5-397b-a17b",
+    "input": "0.6",
+    "output": "3.6",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.35",
+     "coding": null,
+     "long_output": "2.55"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

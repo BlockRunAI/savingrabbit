@@ -1,0 +1,197 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen3-coder-next",
+  "canonicalId": "alibaba/qwen3-coder-next",
+  "name": "Qwen3 Coder Next",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen3-coder-next/",
+  "providerCount": 5,
+  "cheapest": {
+   "chat": [
+    "huggingface",
+    "nano-gpt",
+    "openrouter"
+   ],
+   "coding": [
+    "huggingface",
+    "nano-gpt",
+    "openrouter"
+   ],
+   "long_output": [
+    "huggingface",
+    "nano-gpt",
+    "openrouter"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen3-coder-next.json",
+  "markdown": "https://savingrabbit.com/prices/qwen3-coder-next.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen3-Coder-Next",
+    "input": "0.12",
+    "output": "0.8",
+    "cacheRead": "0.07",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.29",
+     "coding": "0.153",
+     "long_output": "0.562"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "qwen/qwen3-coder-next",
+    "input": "0.12",
+    "output": "0.8",
+    "cacheRead": "0.07",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.29",
+     "coding": "0.153",
+     "long_output": "0.562"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen3-coder-next",
+    "input": "0.12",
+    "output": "0.8",
+    "cacheRead": "0.07",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.29",
+     "coding": "0.153",
+     "long_output": "0.562"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 4
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "qwen.qwen3-coder-next",
+    "input": "0.5",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.675",
+     "coding": null,
+     "long_output": "0.955"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 4
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "alibaba/qwen3-coder-next",
+    "input": "0.5",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.675",
+     "coding": null,
+     "long_output": "0.955"
+    },
+    "contextWindow": 256000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

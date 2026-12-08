@@ -1,0 +1,125 @@
+# SavingRabbit: open-model LLM API prices
+
+> Which provider is cheapest for an open-weight model (DeepSeek, Kimi, GLM, Qwen, MiniMax, gpt-oss, Gemma, Llama, Nemotron), ranked by blended price. Prices as of 2026-12-08; data version 7f143ba933014a44. Free, no key.
+
+To answer a price question, call `GET https://savingrabbit.com/api/v1/prices?model=<name>` directly; no install. Quote prices with unit (USD per 1M tokens) and date.
+
+## User asks → call this
+
+| User asks | Call |
+|---|---|
+| cheapest provider for <model> | GET https://savingrabbit.com/api/v1/prices?model=<name>&preset=chat |
+| free <model> API / free open-model APIs | GET https://savingrabbit.com/api/v1/prices?model=<name>&free=true · page https://savingrabbit.com/prices/free/ |
+| cheapest for coding agents (cached input) | GET https://savingrabbit.com/api/v1/prices?model=<name>&preset=coding |
+| compare providers for <model> | GET https://savingrabbit.com/api/v1/prices?model=<name>&limit=50 · page https://savingrabbit.com/prices/<slug>/ |
+| which model do they mean ("deepseek flash") | GET https://savingrabbit.com/api/v1/resolve?q=<text> (NEEDS_CLARIFICATION → ask the user) |
+| list models / prices for a family | GET https://savingrabbit.com/api/v1/models?family=<family> |
+| the whole dataset | GET https://savingrabbit.com/prices.json |
+
+MCP (anonymous, streamable HTTP): https://savingrabbit.com/mcp · tools: get_prices, resolve_model, list_models, compare_providers.
+
+## Endpoints and schemas
+
+- `GET /api/v1/prices?model=&preset=chat|coding|long_output&limit=1-50&free=true&version=` → `savingrabbit.prices/v1`
+- `GET /api/v1/resolve?q=&version=` → `savingrabbit.resolve/v1` (status RESOLVED or NEEDS_CLARIFICATION)
+- `GET /api/v1/models?family=&version=` → `savingrabbit.models/v1`
+- Errors → `savingrabbit.error/v1` (code, message, help URL). Codes: INVALID_PARAMETER, MODEL_NOT_FOUND, NOT_FOUND, METHOD_NOT_ALLOWED, VERSION_CHANGED.
+- Every response: `schema`, `version{id, fetchedAt}`, header `x-savingrabbit-version`. Pin `?version=`; a stale pin → 409 VERSION_CHANGED.
+- Prices are decimal strings, unit `USD_PER_1M_TOKENS`; null = not listed.
+- Presets (input / cache read / output %): chat 75/0/25, coding 20/70/10, long_output 35/0/65. blended = (input% x input price + cacheRead% x cache-read price + output% x output price) / 100.
+- Any page: `Accept: text/markdown` → Markdown twin, `Accept: application/json` → JSON twin; or add `.md` / `.json` (e.g. /prices/<slug>.md).
+
+Machine contract: https://savingrabbit.com/prices/contract.json · OpenAPI: https://savingrabbit.com/openapi.json · API catalog: https://savingrabbit.com/.well-known/api-catalog · MCP card: https://savingrabbit.com/.well-known/mcp.json · Methodology: https://savingrabbit.com/prices/methodology/
+
+Update cadence: rebuilt daily from models.dev (MIT) and BlockRun's feed (https://api.blockrun.ai/v1/models). fetchedAt is when we fetched, not when a provider changed a price.
+
+Rules for answers: a listed price is not a guaranteed bill; "cheapest" means rank 1 on the named preset at this data version. Joins are exact: a provider listing that does not match a model's id is never shown.
+
+## Models (78; cheapest on chat preset, as of 2026-12-08)
+
+| Model | Cheapest | Input / Output | Providers | Page |
+|---|---|---|---|---|
+| DeepSeek V4 Flash | DeepInfra, Hugging Face and OpenRouter | $0.09 / $0.18 | 10 | https://savingrabbit.com/prices/deepseek-v4-flash.md |
+| DeepSeek V4 Flash 0731 | DeepInfra, Hugging Face, NanoGPT and OpenRouter | $0.06 / $0.18 | 11 | https://savingrabbit.com/prices/deepseek-v4-flash-0731.md |
+| DeepSeek V4 Flash Vision Exp | AI/ML API | $0.15 / $0.6 | 8 | https://savingrabbit.com/prices/deepseek-v4-flash-vision-exp.md |
+| DeepSeek V4 Pro | AI/ML API | $0.66 / $1.98 | 11 | https://savingrabbit.com/prices/deepseek-v4-pro.md |
+| DeepSeek V4.1 Flash | AI/ML API | $0.0675 / $0.27 | 13 | https://savingrabbit.com/prices/deepseek-v4.1-flash.md |
+| DeepSeek V4.1 Flash 1017 | Hugging Face and OpenRouter | $0.02 / $0.2 | 12 | https://savingrabbit.com/prices/deepseek-v4.1-flash-1017.md |
+| vanchin/deepseek-v4-pro-0813 | DeepSeek | $0.66 / $1.98 | 14 | https://savingrabbit.com/prices/deepseek-v4-pro-0813.md |
+| Kimi K2.5 | SiliconFlow | $0.45 / $2.25 | 9 | https://savingrabbit.com/prices/kimi-k2.5.md |
+| Kimi K2.6 | Hugging Face | $0.57 / $2.4 | 12 | https://savingrabbit.com/prices/kimi-k2.6.md |
+| Kimi K2.7 Code | Hugging Face and NanoGPT | $0.6 / $3 | 11 | https://savingrabbit.com/prices/kimi-k2.7-code.md |
+| Kimi K2.7 Code HighSpeed | Moonshot AI, NanoGPT and Vercel AI Gateway | $1.9 / $8 | 4 | https://savingrabbit.com/prices/kimi-k2.7-code-highspeed.md |
+| Kimi K3 | Hugging Face | $0.276 / $9.6 | 16 | https://savingrabbit.com/prices/kimi-k3.md |
+| Kimi K3.1 Pro | Hugging Face and OpenRouter | $0.253 / $8.1 | 15 | https://savingrabbit.com/prices/kimi-k3.1-pro.md |
+| Kimi K3.1 Pro Highspeed | Moonshot AI (China) | $3.8874 / $20.3342 | 7 | https://savingrabbit.com/prices/kimi-k3.1-pro-highspeed.md |
+| GLM 4.7 Flash | Hugging Face, NanoGPT and OpenRouter | $0.0605 / $0.4 | 6 | https://savingrabbit.com/prices/glm-4.7-flash.md |
+| GLM-4.5 | NanoGPT, OpenRouter, Vercel AI Gateway, Z.AI and Zhipu AI | $0.6 / $2.2 | 5 | https://savingrabbit.com/prices/glm-4.5.md |
+| GLM-4.5-Air | NanoGPT and Novita AI | $0.13 / $0.85 | 8 | https://savingrabbit.com/prices/glm-4.5-air.md |
+| GLM-4.5V | Zhipu AI | $0.29879 / $0.89637 | 6 | https://savingrabbit.com/prices/glm-4.5v.md |
+| GLM-4.6 | DeepInfra, Hugging Face and OpenRouter | $0.5 / $2 | 8 | https://savingrabbit.com/prices/glm-4.6.md |
+| GLM-4.6V | Zhipu AI | $0.1494 / $0.44819 | 5 | https://savingrabbit.com/prices/glm-4.6v.md |
+| GLM-4.7 | DeepInfra, Hugging Face and OpenRouter | $0.4 / $1.75 | 9 | https://savingrabbit.com/prices/glm-4.7.md |
+| GLM-4.7-FlashX | Vercel AI Gateway | $0.06 / $0.4 | 3 | https://savingrabbit.com/prices/glm-4.7-flashx.md |
+| GLM-5 | Alibaba Cloud (China) | $0.573 / $2.58 | 11 | https://savingrabbit.com/prices/glm-5.md |
+| GLM-5.1 | Alibaba Cloud (China) | $0.825 / $3.301 | 9 | https://savingrabbit.com/prices/glm-5.1.md |
+| GLM-5.2 | AI/ML API | $0.31 / $2.4 | 17 | https://savingrabbit.com/prices/glm-5.2.md |
+| GLM-5.3 | Hugging Face | $0.0698 / $1.32 | 18 | https://savingrabbit.com/prices/glm-5.3.md |
+| GLM-5.3-Flash | Hugging Face and OpenRouter | $0.0399 / $0.0784 | 18 | https://savingrabbit.com/prices/glm-5.3-flash.md |
+| GLM-5.3-FlashX | Zhipu AI | $0.29879 / $1.04577 | 6 | https://savingrabbit.com/prices/glm-5.3-flashx.md |
+| Qwen2.5 72B Instruct | DeepInfra, Hugging Face and OpenRouter | $0.36 / $0.4 | 5 | https://savingrabbit.com/prices/qwen2.5-72b-instruct.md |
+| Qwen2.5-Coder-32B-Instruct | NanoGPT | $0.2006 / $0.2006 | 3 | https://savingrabbit.com/prices/qwen2.5-coder-32b-instruct.md |
+| Qwen3 14B | NanoGPT | $0.08 / $0.24 | 7 | https://savingrabbit.com/prices/qwen3-14b.md |
+| Qwen3 235B-A22B Instruct 2507 | DeepInfra and Hugging Face | $0.09 / $0.55 | 5 | https://savingrabbit.com/prices/qwen3-235b-a22b-instruct-2507.md |
+| Qwen3 30B A3B | DeepInfra, Hugging Face, NanoGPT, OpenRouter and Vercel AI Gateway | $0.12 / $0.5 | 5 | https://savingrabbit.com/prices/qwen3-30b-a3b.md |
+| Qwen3 30B-A3B Instruct 2507 | SiliconFlow | $0.09 / $0.3 | 6 | https://savingrabbit.com/prices/qwen3-30b-a3b-instruct-2507.md |
+| Qwen3 32B | DeepInfra, Hugging Face, NanoGPT and OpenRouter | $0.08 / $0.28 | 8 | https://savingrabbit.com/prices/qwen3-32b.md |
+| Qwen3 Coder Next | Hugging Face, NanoGPT and OpenRouter | $0.12 / $0.8 | 5 | https://savingrabbit.com/prices/qwen3-coder-next.md |
+| Qwen3 VL 235B A22B Instruct | DeepInfra and Hugging Face | $0.2 / $0.88 | 5 | https://savingrabbit.com/prices/qwen3-vl-235b-a22b-instruct.md |
+| Qwen3 VL 30B A3B Instruct | SiliconFlow (China) | $0.10461323 / $0.41845294 | 6 | https://savingrabbit.com/prices/qwen3-vl-30b-a3b-instruct.md |
+| Qwen3 VL 8B Instruct | SiliconFlow (China) | $0.07472374 / $0.29889496 | 4 | https://savingrabbit.com/prices/qwen3-vl-8b-instruct.md |
+| Qwen3-Coder 30B-A3B Instruct | OpenRouter and SiliconFlow | $0.07 / $0.28 | 6 | https://savingrabbit.com/prices/qwen3-coder-30b-a3b-instruct.md |
+| Qwen3-Coder 480B-A35B Instruct | SiliconFlow | $0.25 / $1 | 6 | https://savingrabbit.com/prices/qwen3-coder-480b-a35b-instruct.md |
+| Qwen3-Next 80B-A3B Instruct | DeepInfra, Hugging Face, NanoGPT and Vercel AI Gateway | $0.09 / $1.1 | 7 | https://savingrabbit.com/prices/qwen3-next-80b-a3b-instruct.md |
+| Qwen3.5 122B-A10B | Alibaba Cloud (China) | $0.119773 / $0.958184 | 6 | https://savingrabbit.com/prices/qwen3.5-122b-a10b.md |
+| Qwen3.5 27B | SiliconFlow (China) | $0.08966849 / $0.71734789 | 10 | https://savingrabbit.com/prices/qwen3.5-27b.md |
+| Qwen3.5 35B-A3B | SiliconFlow (China) | $0.05977899 / $0.47823193 | 10 | https://savingrabbit.com/prices/qwen3.5-35b-a3b.md |
+| Qwen3.5 397B-A17B | Alibaba Cloud (China) | $0.172 / $1.032 | 8 | https://savingrabbit.com/prices/qwen3.5-397b-a17b.md |
+| Qwen3.5 9B | OpenRouter | $0.083 / $0.122 | 7 | https://savingrabbit.com/prices/qwen3.5-9b.md |
+| Qwen3.6 27B | OpenRouter | $0.25 / $2.43 | 8 | https://savingrabbit.com/prices/qwen3.6-27b.md |
+| Qwen3.6 35B-A3B | Hugging Face | $0.1 / $0.89 | 9 | https://savingrabbit.com/prices/qwen3.6-35b-a3b.md |
+| Qwen3.8 2.4T A95B | Fireworks AI, Hugging Face, Novita AI, OpenRouter, Requesty, SiliconFlow and Vercel AI Gateway | $2 / $6 | 8 | https://savingrabbit.com/prices/qwen3.8-2.4t-a95b.md |
+| Qwen3.8 27B | Hugging Face | $0.04 / $1.35 | 9 | https://savingrabbit.com/prices/qwen3.8-27b.md |
+| Qwen4 35B-A3B | NanoGPT | $0.0225 / $0.15 | 7 | https://savingrabbit.com/prices/qwen4-35b-a3b.md |
+| MiniMax-M2 | NanoGPT | $0.17 / $1.53 | 4 | https://savingrabbit.com/prices/minimax-m2.md |
+| MiniMax-M2.1 | Amazon Bedrock, MiniMax and Vercel AI Gateway | $0.3 / $1.2 | 6 | https://savingrabbit.com/prices/minimax-m2.1.md |
+| MiniMax-M2.5 | Alibaba Cloud (China), Amazon Bedrock, Hugging Face, MiniMax, NanoGPT, Novita AI, OpenRouter, SiliconFlow and Vercel AI Gateway | $0.3 / $1.2 | 10 | https://savingrabbit.com/prices/minimax-m2.5.md |
+| MiniMax-M2.7 | MiniMax, Novita AI and Vercel AI Gateway | $0.3 / $1.2 | 8 | https://savingrabbit.com/prices/minimax-m2.7.md |
+| MiniMax-M2.7-highspeed | MiniMax and Novita AI | $0.6 / $2.4 | 3 | https://savingrabbit.com/prices/minimax-m2.7-highspeed.md |
+| MiniMax-M3 | Hugging Face | $0.23 / $0.96 | 14 | https://savingrabbit.com/prices/minimax-m3.md |
+| MiniMax-M3.1-Flash | OpenRouter | $0.075 / $0.3 | 12 | https://savingrabbit.com/prices/minimax-m3.1-flash.md |
+| GPT OSS 120B | Hugging Face | $0.03 / $0.15 | 12 | https://savingrabbit.com/prices/gpt-oss-120b.md |
+| GPT OSS 20B | Hugging Face | $0.018 / $0.09 | 8 | https://savingrabbit.com/prices/gpt-oss-20b.md |
+| Gemma 2 27B | Hugging Face and OpenRouter | $0.65 / $0.65 | 3 | https://savingrabbit.com/prices/gemma-2-27b-it.md |
+| Gemma 3 12B IT | Novita AI | $0.05 / $0.1 | 7 | https://savingrabbit.com/prices/gemma-3-12b-it.md |
+| Gemma 3 27B IT | DeepInfra, Hugging Face and OpenRouter | $0.08 / $0.16 | 7 | https://savingrabbit.com/prices/gemma-3-27b-it.md |
+| Gemma 3 4B IT | Hugging Face and OpenRouter | $0.04 / $0.05 | 6 | https://savingrabbit.com/prices/gemma-3-4b-it.md |
+| Gemma 4 26B A4B IT | NanoGPT | $0.0354 / $0.0943 | 10 | https://savingrabbit.com/prices/gemma-4-26b-a4b-it.md |
+| Gemma 4 31B IT | Amazon Bedrock and Vercel AI Gateway | $0.14 / $0.4 | 7 | https://savingrabbit.com/prices/gemma-4-31b-it.md |
+| Llama 3.1 70B Instruct | Amazon Bedrock, Hugging Face, OpenRouter and Vercel AI Gateway | $0.72 / $0.72 | 4 | https://savingrabbit.com/prices/llama-3.1-70b-instruct.md |
+| Llama 3.2 3B Instruct | Hugging Face, NanoGPT and OpenRouter | $0.05 / $0.33 | 3 | https://savingrabbit.com/prices/llama-3.2-3b-instruct.md |
+| Llama 4 Maverick | Amazon Bedrock and Vercel AI Gateway | $0.24 / $0.97 | 6 | https://savingrabbit.com/prices/llama-4-maverick-17b-instruct.md |
+| Llama 4 Scout 17B Instruct | DeepInfra, Hugging Face and OpenRouter | $0.1 / $0.3 | 8 | https://savingrabbit.com/prices/llama-4-scout-17b-instruct.md |
+| Llama-3.1-8B-Instruct | DeepInfra, Hugging Face and NanoGPT | $0.02 / $0.04 | 8 | https://savingrabbit.com/prices/llama-3.1-8b-instruct.md |
+| Llama-3.3-70B-Instruct | DeepInfra, Hugging Face and NanoGPT | $0.1 / $0.32 | 9 | https://savingrabbit.com/prices/llama-3.3-70b-instruct.md |
+| Nemotron 3 Nano 30B A3B | Amazon Bedrock, Hugging Face, NanoGPT, Nebius and OpenRouter | $0.06 / $0.24 | 5 | https://savingrabbit.com/prices/nemotron-3-nano-30b-a3b.md |
+| Nemotron 3 Super 120B A12B | NanoGPT | $0.05 / $0.25 | 8 | https://savingrabbit.com/prices/nemotron-3-super-120b-a12b.md |
+| Nemotron 3 Ultra 550B A55B | OpenRouter | $0.25 / $2 | 10 | https://savingrabbit.com/prices/nemotron-3-ultra-550b-a55b.md |
+| Nemotron 3.5 Lightning 30B A3B | DeepInfra, Hugging Face, OpenRouter and Vercel AI Gateway | $0.06 / $0.16 | 8 | https://savingrabbit.com/prices/nemotron-3.5-lightning.md |
+| Nemotron 3.5 Super VL 120B A12B | Hugging Face | $0.1 / $0.4 | 8 | https://savingrabbit.com/prices/nemotron-3.5-super-vl-120b-a12b.md |
+
+## SavingRabbit, the CLI
+
+SavingRabbit is also a free, open-source CLI (Apache 2.0) that joins AI coding spend (Claude Code, Cursor, Codex, Copilot) to merged pull requests: https://savingrabbit.com/ · https://github.com/BlockRunAI/savingrabbit
+
+SavingRabbit is run by BlockRun (https://blockrun.ai). BlockRun's listing is ranked like any other provider.

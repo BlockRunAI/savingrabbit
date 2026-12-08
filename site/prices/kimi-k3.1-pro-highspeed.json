@@ -1,0 +1,253 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "kimi-k3.1-pro-highspeed",
+  "canonicalId": "moonshotai/kimi-k3.1-pro-highspeed",
+  "name": "Kimi K3.1 Pro Highspeed",
+  "family": "Kimi",
+  "url": "https://savingrabbit.com/prices/kimi-k3.1-pro-highspeed/",
+  "providerCount": 7,
+  "cheapest": {
+   "chat": [
+    "moonshotai-cn"
+   ],
+   "coding": [
+    "moonshotai",
+    "nano-gpt",
+    "novita-ai",
+    "requesty",
+    "vercel"
+   ],
+   "long_output": [
+    "moonshotai",
+    "nano-gpt",
+    "novita-ai",
+    "requesty",
+    "vercel"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/kimi-k3.1-pro-highspeed.json",
+  "markdown": "https://savingrabbit.com/prices/kimi-k3.1-pro-highspeed.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 6,
+     "long_output": 6
+    },
+    "provider": "Moonshot AI (China)",
+    "providerId": "moonshotai-cn",
+    "modelId": "kimi-k3.1-pro-highspeed",
+    "input": "3.8874",
+    "output": "20.3342",
+    "cacheRead": "0.1944",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "7.9991",
+     "coding": "2.94698",
+     "long_output": "14.57782"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.kimi.com/docs/api/chat",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Moonshot AI",
+    "providerId": "moonshotai",
+    "modelId": "kimi-k3.1-pro-highspeed",
+    "input": "4",
+    "output": "20",
+    "cacheRead": "0.2",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "8",
+     "coding": "2.94",
+     "long_output": "14.4"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.kimi.ai/docs/api/chat",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "moonshotai/kimi-k3.1-pro-highspeed",
+    "input": "4",
+    "output": "20",
+    "cacheRead": "0.2",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "8",
+     "coding": "2.94",
+     "long_output": "14.4"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "moonshotai/kimi-k3.1-pro-highspeed",
+    "input": "4",
+    "output": "20",
+    "cacheRead": "0.2",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "8",
+     "coding": "2.94",
+     "long_output": "14.4"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Requesty",
+    "providerId": "requesty",
+    "modelId": "kimi-k3.1-pro-highspeed",
+    "input": "4",
+    "output": "20",
+    "cacheRead": "0.2",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "8",
+     "coding": "2.94",
+     "long_output": "14.4"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://requesty.ai/solution/llm-routing/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "moonshotai/kimi-k3.1-pro-highspeed",
+    "input": "4",
+    "output": "20",
+    "cacheRead": "0.2",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "8",
+     "coding": "2.94",
+     "long_output": "14.4"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 7,
+     "coding": 7,
+     "long_output": 7
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "kimi/kimi-k3.1-pro-highspeed",
+    "input": "3.895136",
+    "output": "20.374556",
+    "cacheRead": "0.194757",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "8.014991",
+     "coding": "2.952813",
+     "long_output": "14.606759"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

@@ -1,0 +1,416 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "minimax-m3.1-flash",
+  "canonicalId": "minimax/MiniMax-M3.1-Flash",
+  "name": "MiniMax-M3.1-Flash",
+  "family": "MiniMax",
+  "url": "https://savingrabbit.com/prices/minimax-m3.1-flash/",
+  "providerCount": 12,
+  "cheapest": {
+   "chat": [
+    "openrouter"
+   ],
+   "coding": [
+    "openrouter"
+   ],
+   "long_output": [
+    "openrouter"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/minimax-m3.1-flash.json",
+  "markdown": "https://savingrabbit.com/prices/minimax-m3.1-flash.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "minimax/minimax-m3.1-flash",
+    "input": "0.075",
+    "output": "0.3",
+    "cacheRead": "0.0075",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.13125",
+     "coding": "0.05025",
+     "long_output": "0.22125"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "MiniMaxAI/MiniMax-M3.1-Flash",
+    "input": "0.13125",
+    "output": "0.525",
+    "cacheRead": "0.013125",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.229688",
+     "coding": "0.087938",
+     "long_output": "0.387188"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "MiniMax (China)",
+    "providerId": "minimax-cn",
+    "modelId": "MiniMax-M3.1-Flash",
+    "input": "0.1494",
+    "output": "0.5976",
+    "cacheRead": "0.0149",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.26145",
+     "coding": "0.10007",
+     "long_output": "0.44073"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": 4,
+     "long_output": 4
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "MiniMax/MiniMax-M3.1-Flash",
+    "input": "0.149813",
+    "output": "0.599252",
+    "cacheRead": "0.014981",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.262173",
+     "coding": "0.100375",
+     "long_output": "0.441948"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "Fireworks AI",
+    "providerId": "fireworks-ai",
+    "modelId": "accounts/fireworks/models/minimax-m3p1-flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.015",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.1005",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://fireworks.ai/docs/",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "MiniMax",
+    "providerId": "minimax",
+    "modelId": "MiniMax-M3.1-Flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.015",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.1005",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.io/docs/guides/quickstart",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "minimax/minimax-m3.1-flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.015",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.1005",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "Nebius",
+    "providerId": "nebius",
+    "modelId": "MiniMaxAI/MiniMax-M3.1-Flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.015",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.1005",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.tokenfactory.nebius.com/",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "minimax/minimax-m3.1-flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.015",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.1005",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "Together AI",
+    "providerId": "togetherai",
+    "modelId": "MiniMaxAI/MiniMax-M3.1-Flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.015",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.1005",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.together.ai/docs/serverless-models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "minimax/minimax-m3.1-flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.015",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.1005",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 12,
+     "coding": 12,
+     "long_output": 12
+    },
+    "provider": "Requesty",
+    "providerId": "requesty",
+    "modelId": "minimax-m3.1-flash",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.07",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.229",
+     "long_output": "0.885"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://requesty.ai/solution/llm-routing/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": [
+   {
+    "provider": "BlockRun",
+    "providerId": "blockrun",
+    "modelId": "nvidia/minimax-m3.1-flash",
+    "free": true,
+    "contextWindow": 1048576,
+    "limits": "No key, no wallet. Capacity is shared: when the model is busy, another free model answers and the response's model field names it.",
+    "limitsSource": "https://blockrun.ai/free",
+    "isBlockRun": true,
+    "region": null,
+    "source": {
+     "dataset": "blockrun",
+     "url": "https://api.blockrun.ai/v1/models",
+     "fetchedAt": "2026-12-08T02:03:09Z"
+    },
+    "noKey": true,
+    "callUrl": "https://blockrun.ai/free",
+    "call": "curl https://blockrun.ai/api/v1/chat/completions -H \"Content-Type: application/json\" -d '{\"model\": \"nvidia/minimax-m3.1-flash\", \"messages\": [{\"role\": \"user\", \"content\": \"Hello\"}]}'"
+   },
+   {
+    "provider": "NVIDIA",
+    "providerId": "nvidia",
+    "modelId": "minimaxai/minimax-m3.1-flash",
+    "free": true,
+    "contextWindow": 262144,
+    "limits": null,
+    "limitsSource": null,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.api.nvidia.com/nim/",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ]
+ }
+}

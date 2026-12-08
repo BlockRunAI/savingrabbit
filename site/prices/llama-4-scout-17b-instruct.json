@@ -1,0 +1,276 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "llama-4-scout-17b-instruct",
+  "canonicalId": "meta/llama-4-scout-17b-instruct",
+  "name": "Llama 4 Scout 17B Instruct",
+  "family": "Llama",
+  "url": "https://savingrabbit.com/prices/llama-4-scout-17b-instruct/",
+  "providerCount": 8,
+  "cheapest": {
+   "chat": [
+    "deepinfra",
+    "huggingface",
+    "openrouter"
+   ],
+   "coding": [
+    "nano-gpt"
+   ],
+   "long_output": [
+    "deepinfra",
+    "huggingface",
+    "openrouter"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/llama-4-scout-17b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/llama-4-scout-17b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "input": "0.1",
+    "output": "0.3",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.15",
+     "coding": null,
+     "long_output": "0.23"
+    },
+    "contextWindow": 327680,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "input": "0.1",
+    "output": "0.3",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.15",
+     "coding": null,
+     "long_output": "0.23"
+    },
+    "contextWindow": 327680,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "meta-llama/llama-4-scout",
+    "input": "0.1",
+    "output": "0.3",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.15",
+     "coding": null,
+     "long_output": "0.23"
+    },
+    "contextWindow": 327680,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": 1,
+     "long_output": 4
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "meta-llama/llama-4-scout",
+    "input": "0.085",
+    "output": "0.46",
+    "cacheRead": "0.0425",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.17875",
+     "coding": "0.09275",
+     "long_output": "0.32875"
+    },
+    "contextWindow": 328000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": null,
+     "long_output": 5
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "input": "0.18",
+    "output": "0.59",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2825",
+     "coding": null,
+     "long_output": "0.4465"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "meta.llama4-scout-17b-instruct-v1:0",
+    "input": "0.17",
+    "output": "0.66",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2925",
+     "coding": null,
+     "long_output": "0.4885"
+    },
+    "contextWindow": 10000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "meta/llama-4-scout",
+    "input": "0.17",
+    "output": "0.66",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2925",
+     "coding": null,
+     "long_output": "0.4885"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 8,
+     "coding": null,
+     "long_output": 8
+    },
+    "provider": "Google Vertex AI",
+    "providerId": "google-vertex",
+    "modelId": "meta/llama-4-scout-17b-16e-instruct-maas",
+    "input": "0.25",
+    "output": "0.7",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.3625",
+     "coding": null,
+     "long_output": "0.5425"
+    },
+    "contextWindow": 1310720,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}
