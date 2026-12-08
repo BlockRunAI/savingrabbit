@@ -256,12 +256,32 @@ Coverage notes:
 
 ## Open-model API prices (savingrabbit.com/prices)
 
-`build_prices.py` (standard library only) fetches [models.dev](https://models.dev) (MIT) and BlockRun's model feed into `data/`, joins provider listings to open-weight models by exact id only, and writes the price pages, their `.md`/`.json` twins, `llms.txt`, the machine contract and discovery files into `site/`. `lib/prices_api.mjs` serves `/api/v1/{prices,resolve,models}`, the MCP server at `/mcp` and content negotiation as Cloudflare Pages Functions. Rules: [/prices/methodology/](https://savingrabbit.com/prices/methodology/).
+`build_prices.py` (standard library only) fetches [models.dev](https://models.dev) (MIT) and BlockRun's model feed into `data/`, joins provider listings to open-weight models by exact id only, and writes the price pages, their `.md`/`.json` twins, `llms.txt`, the machine contract and discovery files into `site/`. `lib/prices_api.mjs` serves `/api/v1/{prices,resolve,models,cheapest,changes}`, the MCP server at `/mcp` and content negotiation as Cloudflare Pages Functions. Rules: [/prices/methodology/](https://savingrabbit.com/prices/methodology/).
 
 ```sh
 python3 build_prices.py            # fetch, snapshot, build (add --offline to rebuild from data/)
 npx wrangler pages deploy site --project-name savingrabbit --branch prices-preview
 ```
+
+## Data API & MCP
+
+The price tables at [savingrabbit.com/prices](https://savingrabbit.com/prices/) are also a free, anonymous, read-only API. Every provider row carries a `call` recipe (OpenAI-compatible base URL, model id, key env var) where the provider documents one, and `null` where it does not.
+
+```sh
+# cheapest (model, provider) pairs with tool calling and a 128K context, ranked
+curl -s "https://savingrabbit.com/api/v1/cheapest?needs=tools&min_context=128000&limit=5"
+# every provider for one model
+curl -s "https://savingrabbit.com/api/v1/prices?model=deepseek-v4.1-flash"
+# what changed since a date (also an Atom feed: /prices/changes.atom)
+curl -s "https://savingrabbit.com/api/v1/changes?since=2026-12-01"
+```
+
+- MCP server: `https://savingrabbit.com/mcp` (streamable HTTP, no auth). Tools: `find_cheapest`, `get_prices`, `resolve_model`, `list_models`, `compare_providers`. Registry file: [`server.json`](server.json).
+- Agent skill: [`skills/savingrabbit-prices/SKILL.md`](skills/savingrabbit-prices/SKILL.md) (also served at https://savingrabbit.com/SKILL.md). Copy the folder into `~/.claude/skills/` or your Codex skills folder.
+- Routing table for agents: https://savingrabbit.com/llms.txt · OpenAPI: https://savingrabbit.com/openapi.json · Chinese pages: https://savingrabbit.com/zh/prices/
+- `python3 indexnow.py` pings IndexNow with the pages whose data changed in the last build.
+
+SavingRabbit is run by [BlockRun](https://blockrun.ai). To call many of these open models (and closed ones) with one API key, see [blockrun.ai](https://blockrun.ai). BlockRun's own rows are ranked by the same formula as every other provider and never pinned.
 
 ## Test
 
