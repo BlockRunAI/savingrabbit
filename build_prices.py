@@ -602,7 +602,7 @@ def page(path, title, desc, body, jsonld, version, fetched, lang="en", alts=None
     if lang == "zh":
         foot = (f'<p>SavingRabbit 由 <a href="https://blockrun.ai">BlockRun</a> 运营。价格来自 <a href="https://models.dev">models.dev</a>（MIT）和 '
                 f'<a href="{BLOCKRUN}">BlockRun 的实时模型数据</a>，抓取于 {E(fetched)}。数据版本 <span class="mono">{version}</span>。</p>\n'
-                f'<p>通过一个 API 调用这些模型：<a href="https://blockrun.ai">blockrun.ai</a></p>\n'
+                f'<p>其中部分模型可以通过 <a href="https://blockrun.ai">blockrun.ai</a> 的统一 API 调用。</p>\n'
                 f'<p>本页的 <a href="{md}">Markdown</a> · <a href="{js}">JSON</a> · 给 agent：<a href="/llms.txt">llms.txt</a> · <a href="/SKILL.md">SKILL.md</a> · '
                 f'<a href="/openapi.json">OpenAPI</a> · <a href="/.well-known/mcp.json">MCP 服务</a> · <a href="/prices/methodology/">方法说明（英文）</a> · <a href="/prices/">English</a></p>')
     else:

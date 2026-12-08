@@ -2,7 +2,7 @@
 
 Both sites are run by BlockRun. Each link below says so where it appears, points at a page that answers the reader's next question, and uses a plain anchor. No sitewide footer links, no keyword anchors.
 
-savingrabbit.com already links to blockrun.ai from: each BlockRun row (the model's `/models/<slug>` page, only when it returns 200), BlockRun free rows (`/free`), the methodology sources section (live feed and `/models`), the footer ("Call these models through one API: blockrun.ai"), the HF Space and Dataset cards, and the README.
+savingrabbit.com already links to blockrun.ai from: each BlockRun row (the model's `/models/<slug>` page, only when it returns 200), BlockRun free rows (`/free`), the methodology sources section (live feed and `/models`), the footer ("Some of these models can be called through one API at blockrun.ai"), the HF Space and Dataset cards, and the README.
 
 ## Links to add on blockrun.ai
 

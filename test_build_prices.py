@@ -191,7 +191,7 @@ def test():
 
     # BlockRun links: only targets the cached check list says return 200
     assert BR_PAGE in model_html and "https://blockrun.ai/models" in open(os.path.join(site, "prices/methodology/index.html")).read()
-    assert "Call these models through one API: <a href=\"https://blockrun.ai\">blockrun.ai</a>" in model_html
+    assert "Some of these models can be called through one API at <a href=\"https://blockrun.ai\">blockrun.ai</a>." in model_html
     site3, _ = build(fixture({"input": 0.6, "output": 2.0}), links={BR_PAGE: 404})
     h3 = open(os.path.join(site3, "prices/deepseek-v4.1-flash/index.html")).read()
     assert BR_PAGE not in h3 and "Call via BlockRun" not in h3 and "Call free, no key" not in open(os.path.join(site3, "prices/free/index.html")).read()
