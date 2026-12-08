@@ -608,7 +608,7 @@ def page(path, title, desc, body, jsonld, version, fetched, lang="en", alts=None
     else:
         foot = (f'<p>SavingRabbit is run by <a href="https://blockrun.ai">BlockRun</a>. Prices from <a href="https://models.dev">models.dev</a> (MIT) and '
                 f'<a href="{BLOCKRUN}">BlockRun\'s live model feed</a>, fetched {E(fetched)}. Data version <span class="mono">{version}</span>.</p>\n'
-                f'<p>Call these models through one API: <a href="https://blockrun.ai">blockrun.ai</a></p>\n'
+                f'<p>Some of these models can be called through one API at <a href="https://blockrun.ai">blockrun.ai</a>.</p>\n'
                 f'<p>This page as <a href="{md}">Markdown</a> · <a href="{js}">JSON</a> · For agents: <a href="/llms.txt">llms.txt</a> · <a href="/SKILL.md">SKILL.md</a> · '
                 f'<a href="/prices/contract.json">contract.json</a> · <a href="/openapi.json">OpenAPI</a> · <a href="/.well-known/mcp.json">MCP server</a> · '
                 f'<a href="/.well-known/api-catalog">API catalog</a> · <a href="/prices/changes.atom">Price changes</a> · <a href="/prices/methodology/">Methodology</a>'
