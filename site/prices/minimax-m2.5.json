@@ -1,0 +1,344 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "minimax-m2.5",
+  "canonicalId": "minimax/MiniMax-M2.5",
+  "name": "MiniMax-M2.5",
+  "family": "MiniMax",
+  "url": "https://savingrabbit.com/prices/minimax-m2.5/",
+  "providerCount": 10,
+  "cheapest": {
+   "chat": [
+    "alibaba-cn",
+    "amazon-bedrock",
+    "huggingface",
+    "minimax",
+    "nano-gpt",
+    "novita-ai",
+    "openrouter",
+    "siliconflow",
+    "vercel"
+   ],
+   "coding": [
+    "minimax",
+    "novita-ai",
+    "siliconflow"
+   ],
+   "long_output": [
+    "alibaba-cn",
+    "amazon-bedrock",
+    "huggingface",
+    "minimax",
+    "nano-gpt",
+    "novita-ai",
+    "openrouter",
+    "siliconflow",
+    "vercel"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/minimax-m2.5.json",
+  "markdown": "https://savingrabbit.com/prices/minimax-m2.5.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "MiniMax-M2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": null,
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "minimax.minimax-m2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": null,
+     "long_output": "0.885"
+    },
+    "contextWindow": 196608,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 5,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "MiniMaxAI/MiniMax-M2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 65536,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "MiniMax",
+    "providerId": "minimax",
+    "modelId": "MiniMax-M2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.03",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.201",
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.io/docs/guides/quickstart",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 5,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "minimax/minimax-m2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "minimax/minimax-m2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.03",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.201",
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 5,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "minimax/minimax-m2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.06",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.222",
+     "long_output": "0.885"
+    },
+    "contextWindow": 65536,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "MiniMaxAI/MiniMax-M2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": "0.03",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": "0.201",
+     "long_output": "0.885"
+    },
+    "contextWindow": 197000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "minimax/minimax-m2.5",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": null,
+     "long_output": "0.885"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 10,
+     "coding": 4,
+     "long_output": 10
+    },
+    "provider": "MiniMax (China)",
+    "providerId": "minimax-cn",
+    "modelId": "MiniMax-M2.5",
+    "input": "0.3137",
+    "output": "1.2549",
+    "cacheRead": "0.0314",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.549",
+     "coding": "0.21021",
+     "long_output": "0.92548"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

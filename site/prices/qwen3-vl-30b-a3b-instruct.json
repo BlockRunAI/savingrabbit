@@ -1,0 +1,216 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen3-vl-30b-a3b-instruct",
+  "canonicalId": "alibaba/qwen3-vl-30b-a3b-instruct",
+  "name": "Qwen3 VL 30B A3B Instruct",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen3-vl-30b-a3b-instruct/",
+  "providerCount": 6,
+  "cheapest": {
+   "chat": [
+    "siliconflow-cn"
+   ],
+   "coding": [],
+   "long_output": [
+    "siliconflow-cn"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen3-vl-30b-a3b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/qwen3-vl-30b-a3b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "SiliconFlow (China)",
+    "providerId": "siliconflow-cn",
+    "modelId": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "input": "0.10461323",
+    "output": "0.41845294",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.183073",
+     "coding": null,
+     "long_output": "0.308609"
+    },
+    "contextWindow": 262000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": null,
+     "long_output": "0.4425"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": null,
+     "long_output": "0.4425"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen3-vl-30b-a3b-instruct",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": null,
+     "long_output": "0.4425"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": null,
+     "long_output": 5
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "qwen/qwen3-vl-30b-a3b-instruct",
+    "input": "0.2",
+    "output": "0.7",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.325",
+     "coding": null,
+     "long_output": "0.525"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+    "input": "0.29",
+    "output": "1",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.4675",
+     "coding": null,
+     "long_output": "0.7515"
+    },
+    "contextWindow": 262000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

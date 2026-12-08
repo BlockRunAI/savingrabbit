@@ -1,0 +1,197 @@
+{
+ "schema": "savingrabbit.contract/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z"
+ },
+ "base": "https://savingrabbit.com",
+ "summary": "Open-weight LLM API prices by provider, ranked by blended price. Free, anonymous, read-only.",
+ "endpoints": [
+  {
+   "name": "prices",
+   "method": "GET",
+   "path": "/api/v1/prices",
+   "schema": "savingrabbit.prices/v1",
+   "summary": "Providers for one model, ranked by blended price on a preset; includes the cheapest row.",
+   "parameters": [
+    {
+     "name": "model",
+     "required": true,
+     "description": "slug, canonical id or model name; fuzzy names go through resolve"
+    },
+    {
+     "name": "preset",
+     "required": false,
+     "enum": [
+      "chat",
+      "coding",
+      "long_output"
+     ],
+     "default": "chat"
+    },
+    {
+     "name": "limit",
+     "required": false,
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 50,
+     "default": 20
+    },
+    {
+     "name": "free",
+     "required": false,
+     "type": "boolean",
+     "default": false,
+     "description": "true: return the model's free ($0) tiers instead of ranked paid prices"
+    },
+    {
+     "name": "version",
+     "required": false,
+     "description": "pin a data version; a stale pin returns 409 VERSION_CHANGED"
+    }
+   ]
+  },
+  {
+   "name": "resolve",
+   "method": "GET",
+   "path": "/api/v1/resolve",
+   "schema": "savingrabbit.resolve/v1",
+   "summary": "Map a name like 'deepseek flash' to a canonical slug. Ambiguous names return status NEEDS_CLARIFICATION with candidates; nothing is guessed.",
+   "parameters": [
+    {
+     "name": "q",
+     "required": true
+    },
+    {
+     "name": "free",
+     "required": false,
+     "type": "boolean",
+     "default": false,
+     "description": "true: search models that have a free tier"
+    },
+    {
+     "name": "version",
+     "required": false
+    }
+   ]
+  },
+  {
+   "name": "models",
+   "method": "GET",
+   "path": "/api/v1/models",
+   "schema": "savingrabbit.models/v1",
+   "summary": "Every canonical model with slug, family, provider count and cheapest chat price.",
+   "parameters": [
+    {
+     "name": "family",
+     "required": false,
+     "enum": [
+      "DeepSeek",
+      "Kimi",
+      "GLM",
+      "Qwen",
+      "MiniMax",
+      "gpt-oss",
+      "Gemma",
+      "Llama",
+      "Nemotron"
+     ]
+    },
+    {
+     "name": "version",
+     "required": false
+    }
+   ]
+  }
+ ],
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "formula": "blended = (input% x input price + cacheRead% x cache-read price + output% x output price) / 100",
+ "units": [
+  "USD_PER_1M_TOKENS"
+ ],
+ "priceFormat": "decimal string, USD per 1M tokens; null means the provider lists no such price",
+ "versioning": {
+  "header": "x-savingrabbit-version",
+  "pinParameter": "version",
+  "conflictStatus": 409,
+  "onConflict": "re-read /api/v1/models (or this file) and retry once without the stale pin"
+ },
+ "caching": {
+  "lists": "Cache-Control: public, max-age=60 and an ETag; send If-None-Match for 304"
+ },
+ "errors": {
+  "schema": "savingrabbit.error/v1",
+  "shape": {
+   "schema": "savingrabbit.error/v1",
+   "error": {
+    "code": "...",
+    "message": "...",
+    "parameter": "...",
+    "allowed": [
+     "..."
+    ]
+   },
+   "help": "url",
+   "version": {}
+  },
+  "codes": {
+   "INVALID_PARAMETER": 400,
+   "MODEL_NOT_FOUND": 404,
+   "NOT_FOUND": 404,
+   "METHOD_NOT_ALLOWED": 405,
+   "VERSION_CHANGED": 409
+  }
+ },
+ "statuses": {
+  "RESOLVED": "one model matched",
+  "NEEDS_CLARIFICATION": "several models match; ask the user which one, using candidates[]"
+ },
+ "mcp": {
+  "url": "https://savingrabbit.com/mcp",
+  "transport": "streamable-http (JSON responses, stateless)",
+  "authentication": "none",
+  "tools": [
+   "get_prices",
+   "resolve_model",
+   "list_models",
+   "compare_providers"
+  ],
+  "serverCard": "https://savingrabbit.com/.well-known/mcp.json"
+ },
+ "files": {
+  "dataset": "https://savingrabbit.com/prices.json",
+  "free": "https://savingrabbit.com/prices/free.json",
+  "aliases": "https://savingrabbit.com/prices/aliases.json",
+  "modelJson": "https://savingrabbit.com/prices/{slug}.json",
+  "modelMarkdown": "https://savingrabbit.com/prices/{slug}.md",
+  "llms": "https://savingrabbit.com/llms.txt",
+  "openapi": "https://savingrabbit.com/openapi.json",
+  "apiCatalog": "https://savingrabbit.com/.well-known/api-catalog",
+  "methodology": "https://savingrabbit.com/prices/methodology.json"
+ },
+ "contentNegotiation": "Any page answers Accept: text/markdown with its .md twin and Accept: application/json with its JSON twin.",
+ "rules": [
+  "Quote prices with their unit and fetchedAt date.",
+  "Do not describe a listed price as what a user will actually pay.",
+  "'Cheapest' means rank 1 on the named preset at the given data version, nothing more."
+ ]
+}

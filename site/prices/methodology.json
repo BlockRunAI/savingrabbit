@@ -1,0 +1,286 @@
+{
+ "schema": "savingrabbit.methodology/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z"
+ },
+ "sources": [
+  {
+   "name": "models.dev",
+   "url": "https://models.dev/api.json",
+   "license": "MIT",
+   "use": "provider listings and prices"
+  },
+  {
+   "name": "BlockRun model feed",
+   "url": "https://api.blockrun.ai/v1/models",
+   "use": "BlockRun's own listing, one row like any other"
+  }
+ ],
+ "scope": {
+  "families": [
+   "DeepSeek",
+   "Kimi",
+   "GLM",
+   "Qwen",
+   "MiniMax",
+   "gpt-oss",
+   "Gemma",
+   "Llama",
+   "Nemotron"
+  ],
+  "openWeightsOnly": true,
+  "rule": "canonical model whose lab and name match a family, not an embedding/guard/OCR/base model, and marked open-weights by most models.dev listings",
+  "minProvidersForPage": 3
+ },
+ "normalization": [
+  "A listing attaches to a model by models.dev's canonical_model_id when present.",
+  "Otherwise by exact id: lowercase the provider's model id and keep the part after the last '/'; it must equal the canonical model's id the same way. Fireworks ids read '5p3' as '5.3'.",
+  "A tail shared by two canonical models matches neither.",
+  "One listing per provider per model: the listing whose id matches exactly; if none, the provider's listings are used only when they all carry the same price; otherwise none is used.",
+  "$0 listings are free tiers: listed with a Free badge and on /prices/free/ (any open-weight chat model), never ranked against paid rows. BlockRun's free models are listed under BlockRun's own id when they do not match a models.dev model exactly.",
+  "Listings with no price and anything named uncensored/abliterated are not used. Everything not attached is in /prices.json under 'unmatched' with a reason code, never on a page.",
+  "Different checkpoints are different models (DeepSeek V4.1 Flash and V4.1 Flash 1017 are two pages).",
+  "Base price only: long-context surcharges and regional variants are not blended in."
+ ],
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "formula": "blended = (input% x input price + cacheRead% x cache-read price + output% x output price) / 100",
+ "unit": "USD_PER_1M_TOKENS",
+ "ranking": "Competition ranking on blended price (ties share a rank). Presets that need a cache-read price leave providers without one unranked. 'Cheapest' marks rank 1 only, computed at build time.",
+ "providers": {
+  "included": [
+   {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "kind": "first-party"
+   },
+   {
+    "id": "moonshotai",
+    "name": "Moonshot AI",
+    "kind": "first-party"
+   },
+   {
+    "id": "moonshotai-cn",
+    "name": "Moonshot AI (China)",
+    "kind": "first-party"
+   },
+   {
+    "id": "zai",
+    "name": "Z.AI",
+    "kind": "first-party"
+   },
+   {
+    "id": "zhipuai",
+    "name": "Zhipu AI",
+    "kind": "first-party"
+   },
+   {
+    "id": "alibaba",
+    "name": "Alibaba Cloud",
+    "kind": "first-party"
+   },
+   {
+    "id": "alibaba-cn",
+    "name": "Alibaba Cloud (China)",
+    "kind": "first-party"
+   },
+   {
+    "id": "minimax",
+    "name": "MiniMax",
+    "kind": "first-party"
+   },
+   {
+    "id": "minimax-cn",
+    "name": "MiniMax (China)",
+    "kind": "first-party"
+   },
+   {
+    "id": "google",
+    "name": "Google AI Studio",
+    "kind": "first-party"
+   },
+   {
+    "id": "meta",
+    "name": "Meta",
+    "kind": "first-party"
+   },
+   {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "kind": "first-party"
+   },
+   {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "togetherai",
+    "name": "Together AI",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "deepinfra",
+    "name": "DeepInfra",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "fireworks-ai",
+    "name": "Fireworks AI",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "novita-ai",
+    "name": "Novita AI",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "siliconflow",
+    "name": "SiliconFlow",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "siliconflow-cn",
+    "name": "SiliconFlow (China)",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "groq",
+    "name": "Groq",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "baseten",
+    "name": "Baseten",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "vercel",
+    "name": "Vercel AI Gateway",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "azure",
+    "name": "Azure",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "google-vertex",
+    "name": "Google Vertex AI",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "amazon-bedrock",
+    "name": "Amazon Bedrock",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "nebius",
+    "name": "Nebius",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "requesty",
+    "name": "Requesty",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "nano-gpt",
+    "name": "NanoGPT",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "aimlapi",
+    "name": "AI/ML API",
+    "kind": "host or aggregator"
+   },
+   {
+    "id": "blockrun",
+    "name": "BlockRun",
+    "kind": "aggregator (runs this site; ranked like any other row)"
+   }
+  ],
+  "excluded": [
+   "shared-account / account-pool resellers",
+   "reverse-engineered or 'uncensored' endpoints",
+   "New API / One-API relay sites",
+   "subscription coding plans and token plans (not pay-per-token)",
+   "every provider not on the list above"
+  ]
+ },
+ "notes": [
+  "Hugging Face routes language-model requests through OpenRouter (since 2026-11-16), so their listed prices can be identical. Both rows are kept.",
+  "China-region official sites (Alibaba Cloud China, Moonshot AI China, MiniMax China, SiliconFlow China, Zhipu AI bigmodel.cn) are kept and labelled 'China region'. Prices are in USD as models.dev lists them.",
+  "AI/ML API: where it ranks first on DeepSeek models (V4.1 Flash, V4 Pro, V4 Flash Vision Exp), its own pricing page (https://aimlapi.com/ai-ml-api-pricing) was checked on 2026-12-08 and matches models.dev, so the rows are kept. None were excluded as unverifiable."
+ ],
+ "aliases": [
+  {
+   "blockrunId": "deepseek/deepseek-chat",
+   "canonicalId": "deepseek/deepseek-v4.1-flash",
+   "justification": "BlockRun's feed names it 'DeepSeek Chat (V4.1 Flash)' and lists the same prices as deepseek/deepseek-v4.1-flash.",
+   "source": "https://api.blockrun.ai/v1/models"
+  },
+  {
+   "blockrunId": "deepseek/deepseek-reasoner",
+   "canonicalId": "deepseek/deepseek-v4.1-flash",
+   "justification": "BlockRun's feed names it 'DeepSeek Reasoner (V4.1 Flash)' and lists the same prices as deepseek/deepseek-v4.1-flash.",
+   "source": "https://api.blockrun.ai/v1/models"
+  },
+  {
+   "blockrunId": "nvidia/nemotron-3-ultra-550b",
+   "canonicalId": "nvidia/nemotron-3-ultra-550b-a55b",
+   "justification": "blockrun.ai/free describes it as Nemotron 3 Ultra 550B, 550B total / 55B active, which is the a55b checkpoint; models.dev has one Nemotron 3 Ultra 550B.",
+   "source": "https://blockrun.ai/free"
+  }
+ ],
+ "aliasesRejected": [
+  {
+   "blockrunId": "nvidia/nemotron-3-super-120b",
+   "reason": "The id says Nemotron 3; BlockRun's feed and docs say Nemotron 3.5 Super 120B with image input. models.dev has nemotron-3-super-120b-a12b, nemotron-3.5-super-120b-a12b and nemotron-3.5-super-vl-120b-a12b, so the upstream is not unambiguous."
+  },
+  {
+   "blockrunId": "nvidia/nemotron-3.5-bolt",
+   "reason": "BlockRun lists 131,072 tokens of context and image input; models.dev's only Bolt, nemotron-3.5-bolt-e4b, lists 65,536 tokens and text only. The evidence does not show they are the same model."
+  },
+  {
+   "blockrunId": "moonshot/kimi-k3.1-pro-fast",
+   "reason": "models.dev has no 'fast' Kimi K3.1 Pro; kimi-k3.1-pro-highspeed is a different name, so the upstream is not unambiguous."
+  }
+ ],
+ "updates": "Rebuilt daily. fetchedAt is when this site fetched the source, not when the provider changed its price.",
+ "stats": {
+  "modelsInScope": 111,
+  "modelsWithPages": 78,
+  "modelsBelowThreshold": 18,
+  "providersMatched": 28,
+  "listingsRanked": 636,
+  "unmatched": 383,
+  "freeModels": 25,
+  "freeListings": 44,
+  "freeProviders": 10
+ }
+}

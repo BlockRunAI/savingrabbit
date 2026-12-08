@@ -1,0 +1,332 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "deepseek-v4-flash",
+  "canonicalId": "deepseek/deepseek-v4-flash",
+  "name": "DeepSeek V4 Flash",
+  "family": "DeepSeek",
+  "url": "https://savingrabbit.com/prices/deepseek-v4-flash/",
+  "providerCount": 10,
+  "cheapest": {
+   "chat": [
+    "deepinfra",
+    "huggingface",
+    "openrouter"
+   ],
+   "coding": [
+    "deepinfra",
+    "huggingface",
+    "openrouter"
+   ],
+   "long_output": [
+    "deepinfra",
+    "huggingface",
+    "openrouter"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/deepseek-v4-flash.json",
+  "markdown": "https://savingrabbit.com/prices/deepseek-v4-flash.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "deepseek-ai/DeepSeek-V4-Flash",
+    "input": "0.09",
+    "output": "0.18",
+    "cacheRead": "0.018",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.1125",
+     "coding": "0.0486",
+     "long_output": "0.1485"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "deepseek-ai/DeepSeek-V4-Flash",
+    "input": "0.09",
+    "output": "0.18",
+    "cacheRead": "0.018",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.1125",
+     "coding": "0.0486",
+     "long_output": "0.1485"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "deepseek/deepseek-v4-flash",
+    "input": "0.09",
+    "output": "0.18",
+    "cacheRead": "0.018",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.1125",
+     "coding": "0.0486",
+     "long_output": "0.1485"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": 4,
+     "long_output": 4
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "deepseek/deepseek-v4-flash",
+    "input": "0.13",
+    "output": "0.26",
+    "cacheRead": "0.028",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.1625",
+     "coding": "0.0716",
+     "long_output": "0.2145"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "deepseek-ai/DeepSeek-V4-Flash",
+    "input": "0.13",
+    "output": "0.28",
+    "cacheRead": "0.028",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.1675",
+     "coding": "0.0736",
+     "long_output": "0.2275"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": 6,
+     "long_output": 6
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "deepseek/deepseek-v4-flash",
+    "input": "0.14",
+    "output": "0.28",
+    "cacheRead": "0.028",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.175",
+     "coding": "0.0756",
+     "long_output": "0.231"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 7,
+     "coding": 7,
+     "long_output": 8
+    },
+    "provider": "AI/ML API",
+    "providerId": "aimlapi",
+    "modelId": "deepseek/deepseek-v4-flash",
+    "input": "0.15",
+    "output": "0.6",
+    "cacheRead": "0.003",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2625",
+     "coding": "0.0921",
+     "long_output": "0.4425"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aimlapi.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 8,
+     "coding": 8,
+     "long_output": 7
+    },
+    "provider": "Azure",
+    "providerId": "azure",
+    "modelId": "deepseek-v4-flash",
+    "input": "0.19",
+    "output": "0.51",
+    "cacheRead": "0.028",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.27",
+     "coding": "0.1086",
+     "long_output": "0.398"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 9,
+     "coding": 9,
+     "long_output": 9
+    },
+    "provider": "Requesty",
+    "providerId": "requesty",
+    "modelId": "deepseek-v4-flash",
+    "input": "0.28",
+    "output": "0.56",
+    "cacheRead": "0.07",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.35",
+     "coding": "0.161",
+     "long_output": "0.462"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://requesty.ai/solution/llm-routing/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 10,
+     "coding": 10,
+     "long_output": 10
+    },
+    "provider": "SiliconFlow (China)",
+    "providerId": "siliconflow-cn",
+    "modelId": "deepseek-ai/DeepSeek-V4-Flash",
+    "input": "0.44834243",
+    "output": "1.3450273",
+    "cacheRead": "0.04483424",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.672514",
+     "coding": "0.255555",
+     "long_output": "1.031188"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen3-14b",
+  "canonicalId": "alibaba/qwen3-14b",
+  "name": "Qwen3 14B",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen3-14b/",
+  "providerCount": 7,
+  "cheapest": {
+   "chat": [
+    "nano-gpt"
+   ],
+   "coding": [
+    "nano-gpt"
+   ],
+   "long_output": [
+    "nano-gpt"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen3-14b.json",
+  "markdown": "https://savingrabbit.com/prices/qwen3-14b.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "qwen/qwen3-14b",
+    "input": "0.08",
+    "output": "0.24",
+    "cacheRead": "0.04",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.12",
+     "coding": "0.068",
+     "long_output": "0.184"
+    },
+    "contextWindow": 41000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "Qwen/Qwen3-14B",
+    "input": "0.07",
+    "output": "0.28",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.1225",
+     "coding": null,
+     "long_output": "0.2065"
+    },
+    "contextWindow": 131000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": null,
+     "long_output": 7
+    },
+    "provider": "SiliconFlow (China)",
+    "providerId": "siliconflow-cn",
+    "modelId": "Qwen/Qwen3-14B",
+    "input": "0.07472374",
+    "output": "0.29889496",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.130767",
+     "coding": null,
+     "long_output": "0.220435"
+    },
+    "contextWindow": 131000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "Qwen/Qwen3-14B",
+    "input": "0.12",
+    "output": "0.24",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.15",
+     "coding": null,
+     "long_output": "0.198"
+    },
+    "contextWindow": 40960,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen3-14B",
+    "input": "0.12",
+    "output": "0.24",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.15",
+     "coding": null,
+     "long_output": "0.198"
+    },
+    "contextWindow": 40960,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen3-14b",
+    "input": "0.12",
+    "output": "0.24",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.15",
+     "coding": null,
+     "long_output": "0.198"
+    },
+    "contextWindow": 40960,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "alibaba/qwen-3-14b",
+    "input": "0.12",
+    "output": "0.24",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.15",
+     "coding": null,
+     "long_output": "0.198"
+    },
+    "contextWindow": 40960,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "llama-4-maverick-17b-instruct",
+  "canonicalId": "meta/llama-4-maverick-17b-instruct",
+  "name": "Llama 4 Maverick",
+  "family": "Llama",
+  "url": "https://savingrabbit.com/prices/llama-4-maverick-17b-instruct/",
+  "providerCount": 6,
+  "cheapest": {
+   "chat": [
+    "amazon-bedrock",
+    "vercel"
+   ],
+   "coding": [
+    "huggingface",
+    "nano-gpt",
+    "openrouter"
+   ],
+   "long_output": [
+    "amazon-bedrock",
+    "vercel"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/llama-4-maverick-17b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/llama-4-maverick-17b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "meta.llama4-maverick-17b-instruct-v1:0",
+    "input": "0.24",
+    "output": "0.97",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.4225",
+     "coding": null,
+     "long_output": "0.7145"
+    },
+    "contextWindow": 1000000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "meta/llama-4-maverick",
+    "input": "0.24",
+    "output": "0.97",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.4225",
+     "coding": null,
+     "long_output": "0.7145"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 1,
+     "long_output": 3
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "input": "0.35",
+    "output": "1",
+    "cacheRead": "0.17",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.5125",
+     "coding": "0.289",
+     "long_output": "0.7725"
+    },
+    "contextWindow": 524288,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 1,
+     "long_output": 3
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "meta-llama/llama-4-maverick",
+    "input": "0.35",
+    "output": "1",
+    "cacheRead": "0.17",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.5125",
+     "coding": "0.289",
+     "long_output": "0.7725"
+    },
+    "contextWindow": 1048576,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 1,
+     "long_output": 3
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "meta-llama/llama-4-maverick",
+    "input": "0.35",
+    "output": "1",
+    "cacheRead": "0.17",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.5125",
+     "coding": "0.289",
+     "long_output": "0.7725"
+    },
+    "contextWindow": 524288,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "Google Vertex AI",
+    "providerId": "google-vertex",
+    "modelId": "meta/llama-4-maverick-17b-128e-instruct-maas",
+    "input": "0.35",
+    "output": "1.15",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.55",
+     "coding": null,
+     "long_output": "0.87"
+    },
+    "contextWindow": 524288,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

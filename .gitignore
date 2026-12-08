@@ -2,3 +2,5 @@ savingrabbit-data/
 __pycache__/
 *.csv
 .wrangler/
+!hf/dataset/data/*.csv
+data/models.dev.full.json

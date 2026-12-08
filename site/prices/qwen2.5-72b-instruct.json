@@ -1,0 +1,193 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen2.5-72b-instruct",
+  "canonicalId": "alibaba/qwen2.5-72b-instruct",
+  "name": "Qwen2.5 72B Instruct",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen2.5-72b-instruct/",
+  "providerCount": 5,
+  "cheapest": {
+   "chat": [
+    "deepinfra",
+    "huggingface",
+    "openrouter"
+   ],
+   "coding": [],
+   "long_output": [
+    "deepinfra",
+    "huggingface",
+    "openrouter"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen2.5-72b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/qwen2.5-72b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "Qwen/Qwen2.5-72B-Instruct",
+    "input": "0.36",
+    "output": "0.4",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.37",
+     "coding": null,
+     "long_output": "0.386"
+    },
+    "contextWindow": 32768,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen2.5-72B-Instruct",
+    "input": "0.36",
+    "output": "0.4",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.37",
+     "coding": null,
+     "long_output": "0.386"
+    },
+    "contextWindow": 32768,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen-2.5-72b-instruct",
+    "input": "0.36",
+    "output": "0.4",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.37",
+     "coding": null,
+     "long_output": "0.386"
+    },
+    "contextWindow": 32768,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": null,
+     "long_output": 4
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "Qwen/Qwen2.5-72B-Instruct",
+    "input": "0.59",
+    "output": "0.59",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.59",
+     "coding": null,
+     "long_output": "0.59"
+    },
+    "contextWindow": 33000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": null,
+     "long_output": 5
+    },
+    "provider": "SiliconFlow (China)",
+    "providerId": "siliconflow-cn",
+    "modelId": "Qwen/Qwen2.5-72B-Instruct",
+    "input": "0.61721808",
+    "output": "0.61721808",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.617218",
+     "coding": null,
+     "long_output": "0.617218"
+    },
+    "contextWindow": 33000,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "savingrabbit.aliases/v1",
+ "rule": "A BlockRun id that does not match a models.dev model exactly is attached to one only when BlockRun's own feed or docs name the upstream model unambiguously.",
+ "aliases": [
+  {
+   "blockrunId": "deepseek/deepseek-chat",
+   "canonicalId": "deepseek/deepseek-v4.1-flash",
+   "justification": "BlockRun's feed names it 'DeepSeek Chat (V4.1 Flash)' and lists the same prices as deepseek/deepseek-v4.1-flash.",
+   "source": "https://api.blockrun.ai/v1/models"
+  },
+  {
+   "blockrunId": "deepseek/deepseek-reasoner",
+   "canonicalId": "deepseek/deepseek-v4.1-flash",
+   "justification": "BlockRun's feed names it 'DeepSeek Reasoner (V4.1 Flash)' and lists the same prices as deepseek/deepseek-v4.1-flash.",
+   "source": "https://api.blockrun.ai/v1/models"
+  },
+  {
+   "blockrunId": "nvidia/nemotron-3-ultra-550b",
+   "canonicalId": "nvidia/nemotron-3-ultra-550b-a55b",
+   "justification": "blockrun.ai/free describes it as Nemotron 3 Ultra 550B, 550B total / 55B active, which is the a55b checkpoint; models.dev has one Nemotron 3 Ultra 550B.",
+   "source": "https://blockrun.ai/free"
+  }
+ ],
+ "rejected": [
+  {
+   "blockrunId": "nvidia/nemotron-3-super-120b",
+   "reason": "The id says Nemotron 3; BlockRun's feed and docs say Nemotron 3.5 Super 120B with image input. models.dev has nemotron-3-super-120b-a12b, nemotron-3.5-super-120b-a12b and nemotron-3.5-super-vl-120b-a12b, so the upstream is not unambiguous."
+  },
+  {
+   "blockrunId": "nvidia/nemotron-3.5-bolt",
+   "reason": "BlockRun lists 131,072 tokens of context and image input; models.dev's only Bolt, nemotron-3.5-bolt-e4b, lists 65,536 tokens and text only. The evidence does not show they are the same model."
+  },
+  {
+   "blockrunId": "moonshot/kimi-k3.1-pro-fast",
+   "reason": "models.dev has no 'fast' Kimi K3.1 Pro; kimi-k3.1-pro-highspeed is a different name, so the upstream is not unambiguous."
+  }
+ ],
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "glm-4.5",
+  "canonicalId": "zhipuai/glm-4.5",
+  "name": "GLM-4.5",
+  "family": "GLM",
+  "url": "https://savingrabbit.com/prices/glm-4.5/",
+  "providerCount": 5,
+  "cheapest": {
+   "chat": [
+    "nano-gpt",
+    "openrouter",
+    "vercel",
+    "zai",
+    "zhipuai"
+   ],
+   "coding": [
+    "nano-gpt",
+    "openrouter",
+    "vercel",
+    "zai",
+    "zhipuai"
+   ],
+   "long_output": [
+    "nano-gpt",
+    "openrouter",
+    "vercel",
+    "zai",
+    "zhipuai"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/glm-4.5.json",
+  "markdown": "https://savingrabbit.com/prices/glm-4.5.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "z-ai/glm-4.5",
+    "input": "0.6",
+    "output": "2.2",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1",
+     "coding": "0.417",
+     "long_output": "1.64"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "z-ai/glm-4.5",
+    "input": "0.6",
+    "output": "2.2",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1",
+     "coding": "0.417",
+     "long_output": "1.64"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "zai/glm-4.5",
+    "input": "0.6",
+    "output": "2.2",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1",
+     "coding": "0.417",
+     "long_output": "1.64"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Z.AI",
+    "providerId": "zai",
+    "modelId": "glm-4.5",
+    "input": "0.6",
+    "output": "2.2",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1",
+     "coding": "0.417",
+     "long_output": "1.64"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.z.ai/guides/overview/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Zhipu AI",
+    "providerId": "zhipuai",
+    "modelId": "glm-4.5",
+    "input": "0.6",
+    "output": "2.2",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1",
+     "coding": "0.417",
+     "long_output": "1.64"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

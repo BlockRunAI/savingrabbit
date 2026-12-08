@@ -1,0 +1,221 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen3-coder-480b-a35b-instruct",
+  "canonicalId": "alibaba/qwen3-coder-480b-a35b-instruct",
+  "name": "Qwen3-Coder 480B-A35B Instruct",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen3-coder-480b-a35b-instruct/",
+  "providerCount": 6,
+  "cheapest": {
+   "chat": [
+    "siliconflow"
+   ],
+   "coding": [
+    "deepinfra",
+    "huggingface",
+    "nano-gpt",
+    "openrouter"
+   ],
+   "long_output": [
+    "siliconflow"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen3-coder-480b-a35b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/qwen3-coder-480b-a35b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "input": "0.25",
+    "output": "1",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.4375",
+     "coding": null,
+     "long_output": "0.7375"
+    },
+    "contextWindow": 262000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 2
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo",
+    "input": "0.3",
+    "output": "1",
+    "cacheRead": "0.1",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.475",
+     "coding": "0.23",
+     "long_output": "0.755"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 2
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "input": "0.3",
+    "output": "1",
+    "cacheRead": "0.1",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.475",
+     "coding": "0.23",
+     "long_output": "0.755"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 2
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "qwen/qwen3-coder",
+    "input": "0.3",
+    "output": "1",
+    "cacheRead": "0.1",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.475",
+     "coding": "0.23",
+     "long_output": "0.755"
+    },
+    "contextWindow": 262000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 1,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen3-coder",
+    "input": "0.3",
+    "output": "1",
+    "cacheRead": "0.1",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.475",
+     "coding": "0.23",
+     "long_output": "0.755"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 6,
+     "coding": null,
+     "long_output": 6
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "qwen.qwen3-coder-480b-a35b-v1:0",
+    "input": "0.45",
+    "output": "1.8",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.7875",
+     "coding": null,
+     "long_output": "1.3275"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

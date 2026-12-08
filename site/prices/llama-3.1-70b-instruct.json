@@ -1,0 +1,168 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "llama-3.1-70b-instruct",
+  "canonicalId": "meta/llama-3.1-70b-instruct",
+  "name": "Llama 3.1 70B Instruct",
+  "family": "Llama",
+  "url": "https://savingrabbit.com/prices/llama-3.1-70b-instruct/",
+  "providerCount": 4,
+  "cheapest": {
+   "chat": [
+    "amazon-bedrock",
+    "huggingface",
+    "openrouter",
+    "vercel"
+   ],
+   "coding": [],
+   "long_output": [
+    "amazon-bedrock",
+    "huggingface",
+    "openrouter",
+    "vercel"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/llama-3.1-70b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/llama-3.1-70b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "meta.llama3-1-70b-instruct-v1:0",
+    "input": "0.72",
+    "output": "0.72",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.72",
+     "coding": null,
+     "long_output": "0.72"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "meta-llama/Llama-3.1-70B-Instruct",
+    "input": "0.72",
+    "output": "0.72",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.72",
+     "coding": null,
+     "long_output": "0.72"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "meta-llama/llama-3.1-70b-instruct",
+    "input": "0.72",
+    "output": "0.72",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.72",
+     "coding": null,
+     "long_output": "0.72"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "meta/llama-3.1-70b",
+    "input": "0.72",
+    "output": "0.72",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.72",
+     "coding": null,
+     "long_output": "0.72"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

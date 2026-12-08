@@ -1,0 +1,194 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen3-vl-235b-a22b-instruct",
+  "canonicalId": "alibaba/qwen3-vl-235b-a22b-instruct",
+  "name": "Qwen3 VL 235B A22B Instruct",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen3-vl-235b-a22b-instruct/",
+  "providerCount": 5,
+  "cheapest": {
+   "chat": [
+    "deepinfra",
+    "huggingface"
+   ],
+   "coding": [
+    "deepinfra",
+    "huggingface"
+   ],
+   "long_output": [
+    "deepinfra",
+    "huggingface"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen3-vl-235b-a22b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/qwen3-vl-235b-a22b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "DeepInfra",
+    "providerId": "deepinfra",
+    "modelId": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "input": "0.2",
+    "output": "0.88",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.37",
+     "coding": "0.205",
+     "long_output": "0.642"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://deepinfra.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "input": "0.2",
+    "output": "0.88",
+    "cacheRead": "0.11",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.37",
+     "coding": "0.205",
+     "long_output": "0.642"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 3,
+     "long_output": 3
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
+    "input": "0.21",
+    "output": "1.9",
+    "cacheRead": "0.1",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.6325",
+     "coding": "0.302",
+     "long_output": "1.3085"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": 4,
+     "long_output": 4
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "qwen/qwen3-vl-235b-a22b-instruct",
+    "input": "0.3",
+    "output": "1.9",
+    "cacheRead": "0.15",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.7",
+     "coding": "0.355",
+     "long_output": "1.34"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": null,
+     "long_output": 5
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "qwen.qwen3-vl-235b-a22b",
+    "input": "0.53",
+    "output": "2.66",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.0625",
+     "coding": null,
+     "long_output": "1.9145"
+    },
+    "contextWindow": 262144,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

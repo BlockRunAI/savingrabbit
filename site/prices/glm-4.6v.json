@@ -1,0 +1,191 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "glm-4.6v",
+  "canonicalId": "zhipuai/glm-4.6v",
+  "name": "GLM-4.6V",
+  "family": "GLM",
+  "url": "https://savingrabbit.com/prices/glm-4.6v/",
+  "providerCount": 5,
+  "cheapest": {
+   "chat": [
+    "zhipuai"
+   ],
+   "coding": [
+    "zhipuai"
+   ],
+   "long_output": [
+    "zhipuai"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/glm-4.6v.json",
+  "markdown": "https://savingrabbit.com/prices/glm-4.6v.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Zhipu AI",
+    "providerId": "zhipuai",
+    "modelId": "glm-4.6v",
+    "input": "0.1494",
+    "output": "0.44819",
+    "cacheRead": "0.02988",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.224098",
+     "coding": "0.095615",
+     "long_output": "0.343614"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 4,
+     "long_output": 2
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "z-ai/glm-4.6v",
+    "input": "0.3",
+    "output": "0.9",
+    "cacheRead": "0.055",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.45",
+     "coding": "0.1885",
+     "long_output": "0.69"
+    },
+    "contextWindow": 128000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "z-ai/glm-4.6v",
+    "input": "0.3",
+    "output": "0.9",
+    "cacheRead": "0.05",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.45",
+     "coding": "0.185",
+     "long_output": "0.69"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "Z.AI",
+    "providerId": "zai",
+    "modelId": "glm-4.6v",
+    "input": "0.3",
+    "output": "0.9",
+    "cacheRead": "0.05",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.45",
+     "coding": "0.185",
+     "long_output": "0.69"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.z.ai/guides/overview/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 5,
+     "long_output": 5
+    },
+    "provider": "AI/ML API",
+    "providerId": "aimlapi",
+    "modelId": "z-ai/glm-4.6v",
+    "input": "0.3174",
+    "output": "0.9522",
+    "cacheRead": "0.05819",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.4761",
+     "coding": "0.199433",
+     "long_output": "0.73002"
+    },
+    "contextWindow": 131072,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aimlapi.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

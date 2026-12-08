@@ -1,0 +1,345 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "SavingRabbit open-model price API",
+  "version": "1.0.0+7f143ba933014a44",
+  "description": "Free, anonymous, read-only. Prices are decimal strings in USD per 1M tokens."
+ },
+ "servers": [
+  {
+   "url": "https://savingrabbit.com"
+  }
+ ],
+ "paths": {
+  "/api/v1/prices": {
+   "get": {
+    "operationId": "prices",
+    "summary": "Providers for one model, ranked by blended price on a preset; includes the cheapest row.",
+    "parameters": [
+     {
+      "name": "model",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string"
+      },
+      "description": "slug, canonical id or model name; fuzzy names go through resolve"
+     },
+     {
+      "name": "preset",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "chat",
+        "coding",
+        "long_output"
+       ],
+       "default": "chat"
+      },
+      "description": ""
+     },
+     {
+      "name": "limit",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "default": 20,
+       "minimum": 1,
+       "maximum": 50
+      },
+      "description": ""
+     },
+     {
+      "name": "free",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean",
+       "default": false
+      },
+      "description": "true: return the model's free ($0) tiers instead of ranked paid prices"
+     },
+     {
+      "name": "version",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string"
+      },
+      "description": "pin a data version; a stale pin returns 409 VERSION_CHANGED"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "savingrabbit.prices/v1",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schema": {
+           "const": "savingrabbit.prices/v1"
+          },
+          "version": {
+           "$ref": "#/components/schemas/Version"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/resolve": {
+   "get": {
+    "operationId": "resolve",
+    "summary": "Map a name like 'deepseek flash' to a canonical slug. Ambiguous names return status NEEDS_CLARIFICATION with candidates; nothing is guessed.",
+    "parameters": [
+     {
+      "name": "q",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string"
+      },
+      "description": ""
+     },
+     {
+      "name": "free",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "boolean",
+       "default": false
+      },
+      "description": "true: search models that have a free tier"
+     },
+     {
+      "name": "version",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string"
+      },
+      "description": ""
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "savingrabbit.resolve/v1",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schema": {
+           "const": "savingrabbit.resolve/v1"
+          },
+          "version": {
+           "$ref": "#/components/schemas/Version"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/models": {
+   "get": {
+    "operationId": "models",
+    "summary": "Every canonical model with slug, family, provider count and cheapest chat price.",
+    "parameters": [
+     {
+      "name": "family",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "DeepSeek",
+        "Kimi",
+        "GLM",
+        "Qwen",
+        "MiniMax",
+        "gpt-oss",
+        "Gemma",
+        "Llama",
+        "Nemotron"
+       ]
+      },
+      "description": ""
+     },
+     {
+      "name": "version",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string"
+      },
+      "description": ""
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "savingrabbit.models/v1",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "schema": {
+           "const": "savingrabbit.models/v1"
+          },
+          "version": {
+           "$ref": "#/components/schemas/Version"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "typed error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Error"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Version": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "fetchedAt": {
+      "type": "string",
+      "format": "date-time"
+     }
+    }
+   },
+   "Error": {
+    "type": "object",
+    "properties": {
+     "schema": {
+      "const": "savingrabbit.error/v1"
+     },
+     "error": {
+      "type": "object",
+      "properties": {
+       "code": {
+        "enum": [
+         "INVALID_PARAMETER",
+         "MODEL_NOT_FOUND",
+         "NOT_FOUND",
+         "METHOD_NOT_ALLOWED",
+         "VERSION_CHANGED"
+        ]
+       },
+       "message": {
+        "type": "string"
+       }
+      }
+     },
+     "help": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

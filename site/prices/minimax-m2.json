@@ -1,0 +1,165 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "minimax-m2",
+  "canonicalId": "minimax/MiniMax-M2",
+  "name": "MiniMax-M2",
+  "family": "MiniMax",
+  "url": "https://savingrabbit.com/prices/minimax-m2/",
+  "providerCount": 4,
+  "cheapest": {
+   "chat": [
+    "nano-gpt"
+   ],
+   "coding": [
+    "minimax-cn"
+   ],
+   "long_output": [
+    "amazon-bedrock",
+    "minimax"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/minimax-m2.json",
+  "markdown": "https://savingrabbit.com/prices/minimax-m2.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 2,
+     "long_output": 4
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "minimax/minimax-m2",
+    "input": "0.17",
+    "output": "1.53",
+    "cacheRead": "0.085",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.51",
+     "coding": "0.2465",
+     "long_output": "1.054"
+    },
+    "contextWindow": 200000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "Amazon Bedrock",
+    "providerId": "amazon-bedrock",
+    "modelId": "minimax.minimax-m2",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": null,
+     "long_output": "0.885"
+    },
+    "contextWindow": 204608,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 1
+    },
+    "provider": "MiniMax",
+    "providerId": "minimax",
+    "modelId": "MiniMax-M2",
+    "input": "0.3",
+    "output": "1.2",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.525",
+     "coding": null,
+     "long_output": "0.885"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.io/docs/guides/quickstart",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": 1,
+     "long_output": 3
+    },
+    "provider": "MiniMax (China)",
+    "providerId": "minimax-cn",
+    "modelId": "MiniMax-M2",
+    "input": "0.3137",
+    "output": "1.2549",
+    "cacheRead": "0.0314",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.549",
+     "coding": "0.21021",
+     "long_output": "0.92548"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://platform.minimax.cn/docs/guides/quickstart-preparation",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "linkset": [
+  {
+   "anchor": "https://savingrabbit.com/api/v1/",
+   "service-desc": [
+    {
+     "href": "https://savingrabbit.com/openapi.json",
+     "type": "application/openapi+json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://savingrabbit.com/llms.txt",
+     "type": "text/plain"
+    }
+   ],
+   "service-meta": [
+    {
+     "href": "https://savingrabbit.com/prices/contract.json",
+     "type": "application/json"
+    }
+   ]
+  },
+  {
+   "anchor": "https://savingrabbit.com/mcp",
+   "service-desc": [
+    {
+     "href": "https://savingrabbit.com/.well-known/mcp.json",
+     "type": "application/json"
+    }
+   ]
+  }
+ ]
+}

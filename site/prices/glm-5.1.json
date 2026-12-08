@@ -1,0 +1,300 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "glm-5.1",
+  "canonicalId": "zhipuai/glm-5.1",
+  "name": "GLM-5.1",
+  "family": "GLM",
+  "url": "https://savingrabbit.com/prices/glm-5.1/",
+  "providerCount": 9,
+  "cheapest": {
+   "chat": [
+    "alibaba-cn"
+   ],
+   "coding": [
+    "alibaba-cn"
+   ],
+   "long_output": [
+    "alibaba-cn"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/glm-5.1.json",
+  "markdown": "https://savingrabbit.com/prices/glm-5.1.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "Alibaba Cloud (China)",
+    "providerId": "alibaba-cn",
+    "modelId": "glm-5.1",
+    "input": "0.825",
+    "output": "3.301",
+    "cacheRead": "0.165",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.444",
+     "coding": "0.6106",
+     "long_output": "2.4344"
+    },
+    "contextWindow": 202745,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": 2,
+     "long_output": 2
+    },
+    "provider": "Zhipu AI",
+    "providerId": "zhipuai",
+    "modelId": "glm-5.1",
+    "input": "0.89637",
+    "output": "3.58548",
+    "cacheRead": "0.19421",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.568648",
+     "coding": "0.673769",
+     "long_output": "2.644292"
+    },
+    "contextWindow": 202752,
+    "isBlockRun": false,
+    "region": "CN",
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 3,
+     "coding": 9,
+     "long_output": 3
+    },
+    "provider": "SiliconFlow",
+    "providerId": "siliconflow",
+    "modelId": "zai-org/GLM-5.1",
+    "input": "1.19",
+    "output": "3.74",
+    "cacheRead": "0.6",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "1.8275",
+     "coding": "1.032",
+     "long_output": "2.8475"
+    },
+    "contextWindow": 205000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://cloud.siliconflow.com/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 4,
+     "coding": 3,
+     "long_output": 4
+    },
+    "provider": "Novita AI",
+    "providerId": "novita-ai",
+    "modelId": "zai-org/glm-5.1",
+    "input": "1.38",
+    "output": "4.4",
+    "cacheRead": "0.26",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "2.135",
+     "coding": "0.898",
+     "long_output": "3.343"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://novita.ai/docs/guides/introduction",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 4,
+     "long_output": 5
+    },
+    "provider": "BlockRun",
+    "providerId": "blockrun",
+    "modelId": "zai/glm-5.1",
+    "input": "1.4",
+    "output": "4.4",
+    "cacheRead": "0.26",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "2.15",
+     "coding": "0.902",
+     "long_output": "3.35"
+    },
+    "contextWindow": 200000,
+    "isBlockRun": true,
+    "region": null,
+    "source": {
+     "dataset": "blockrun",
+     "url": "https://api.blockrun.ai/v1/models",
+     "fetchedAt": "2026-12-08T02:03:09Z"
+    },
+    "callUrl": "https://blockrun.ai/models/zai-glm-5.1"
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 4,
+     "long_output": 5
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "z-ai/glm-5.1",
+    "input": "1.4",
+    "output": "4.4",
+    "cacheRead": "0.26",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "2.15",
+     "coding": "0.902",
+     "long_output": "3.35"
+    },
+    "contextWindow": 204800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 4,
+     "long_output": 5
+    },
+    "provider": "Requesty",
+    "providerId": "requesty",
+    "modelId": "glm-5.1",
+    "input": "1.4",
+    "output": "4.4",
+    "cacheRead": "0.26",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "2.15",
+     "coding": "0.902",
+     "long_output": "3.35"
+    },
+    "contextWindow": 200000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://requesty.ai/solution/llm-routing/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 4,
+     "long_output": 5
+    },
+    "provider": "Vercel AI Gateway",
+    "providerId": "vercel",
+    "modelId": "zai/glm-5.1",
+    "input": "1.4",
+    "output": "4.4",
+    "cacheRead": "0.26",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "2.15",
+     "coding": "0.902",
+     "long_output": "3.35"
+    },
+    "contextWindow": 202800,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://github.com/vercel/ai/tree/5eb85cc45a259553501f535b8ac79a77d0e79223/packages/gateway",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 5,
+     "coding": 4,
+     "long_output": 5
+    },
+    "provider": "Z.AI",
+    "providerId": "zai",
+    "modelId": "glm-5.1",
+    "input": "1.4",
+    "output": "4.4",
+    "cacheRead": "0.26",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "2.15",
+     "coding": "0.902",
+     "long_output": "3.35"
+    },
+    "contextWindow": 202752,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.z.ai/guides/overview/pricing",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}

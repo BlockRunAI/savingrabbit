@@ -1,0 +1,137 @@
+{
+ "schema": "savingrabbit.model-prices/v1",
+ "version": {
+  "id": "7f143ba933014a44",
+  "fetchedAt": "2026-12-08T02:02:53Z",
+  "sources": {
+   "models.dev": "2026-12-08T02:02:53Z",
+   "blockrun": "2026-12-08T02:03:09Z"
+  }
+ },
+ "unit": "USD_PER_1M_TOKENS",
+ "presets": {
+  "chat": {
+   "input": 75,
+   "cacheRead": 0,
+   "output": 25,
+   "label": "Chat"
+  },
+  "coding": {
+   "input": 20,
+   "cacheRead": 70,
+   "output": 10,
+   "label": "Coding"
+  },
+  "long_output": {
+   "input": 35,
+   "cacheRead": 0,
+   "output": 65,
+   "label": "Long output"
+  }
+ },
+ "model": {
+  "slug": "qwen2.5-coder-32b-instruct",
+  "canonicalId": "alibaba/qwen2.5-coder-32b-instruct",
+  "name": "Qwen2.5-Coder-32B-Instruct",
+  "family": "Qwen",
+  "url": "https://savingrabbit.com/prices/qwen2.5-coder-32b-instruct/",
+  "providerCount": 3,
+  "cheapest": {
+   "chat": [
+    "nano-gpt"
+   ],
+   "coding": [
+    "nano-gpt"
+   ],
+   "long_output": [
+    "nano-gpt"
+   ]
+  },
+  "json": "https://savingrabbit.com/prices/qwen2.5-coder-32b-instruct.json",
+  "markdown": "https://savingrabbit.com/prices/qwen2.5-coder-32b-instruct.md",
+  "providers": [
+   {
+    "rank": {
+     "chat": 1,
+     "coding": 1,
+     "long_output": 1
+    },
+    "provider": "NanoGPT",
+    "providerId": "nano-gpt",
+    "modelId": "qwen/qwen2.5-coder-32b-instruct",
+    "input": "0.2006",
+    "output": "0.2006",
+    "cacheRead": "0.1003",
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.2006",
+     "coding": "0.13039",
+     "long_output": "0.2006"
+    },
+    "contextWindow": 32000,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://docs.nano-gpt.com",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "Hugging Face",
+    "providerId": "huggingface",
+    "modelId": "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "input": "0.66",
+    "output": "1",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.745",
+     "coding": null,
+     "long_output": "0.881"
+    },
+    "contextWindow": 32768,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://huggingface.co/docs/inference-providers",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   },
+   {
+    "rank": {
+     "chat": 2,
+     "coding": null,
+     "long_output": 2
+    },
+    "provider": "OpenRouter",
+    "providerId": "openrouter",
+    "modelId": "qwen/qwen-2.5-coder-32b-instruct",
+    "input": "0.66",
+    "output": "1",
+    "cacheRead": null,
+    "unit": "USD_PER_1M_TOKENS",
+    "blended": {
+     "chat": "0.745",
+     "coding": null,
+     "long_output": "0.881"
+    },
+    "contextWindow": 32768,
+    "isBlockRun": false,
+    "region": null,
+    "source": {
+     "dataset": "models.dev",
+     "url": "https://openrouter.ai/models",
+     "fetchedAt": "2026-12-08T02:02:53Z"
+    }
+   }
+  ],
+  "freeTiers": []
+ }
+}
